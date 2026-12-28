@@ -3,7 +3,7 @@
 每天北京时间 **08:00 / 20:00** 左右，自动收集科技/AI、英美留学、电子信息与 AI 专业、学术论文、GitHub 热门、NBA（火箭 & 独行侠）和国际新闻，交给 DeepSeek 用中文筛选、总结，然后：
 
 - 📱 发布到手机网页：**https://z94390720-boop.github.io/muse-daily-brief/**
-- 📧 发到你的 Gmail
+- 📧 发到你的邮箱（QQ 邮箱 SMTP）
 - 🤖 保存为 [`briefs/latest.md`](briefs/latest.md)，方便 Muse 连接 GitHub 后直接读取（说明见 [MUSE.md](MUSE.md)）
 
 全部跑在 GitHub Actions 上，**不需要电脑开机，也不需要服务器**。
@@ -19,14 +19,14 @@
 | 名称 | 内容 |
 | --- | --- |
 | `DEEPSEEK_API_KEY` | DeepSeek 的 API Key（https://platform.deepseek.com/api_keys） |
-| `GMAIL_USER` | 发信用的 Gmail 地址 |
-| `GMAIL_APP_PASSWORD` | Gmail **应用专用密码**（16 位，见下面） |
-| `MAIL_TO` | 收件地址，可以写多个，用英文逗号分隔；不填就发给 `GMAIL_USER` |
+| `QQ_EMAIL` | 发信用的 QQ 邮箱（如 `12345678@qq.com`） |
+| `QQ_SMTP_PASSWORD` | QQ 邮箱 16 位 **SMTP 授权码**（不是 QQ 登录密码） |
+| `MAIL_TO` | 收件邮箱（可填 QQ 邮箱、Gmail 等任意邮箱，多个用英文逗号分隔；不填默认发给 `QQ_EMAIL`） |
 
-**怎么拿 Gmail 应用专用密码：**
-1. 打开 https://myaccount.google.com/security ，开启「两步验证」
-2. 打开 https://myaccount.google.com/apppasswords ，名字随便填（如 `daily-brief`），点创建
-3. 复制生成的 16 位密码，填到 `GMAIL_APP_PASSWORD`
+**怎么拿 QQ 邮箱 SMTP 授权码：**
+1. 打开 https://mail.qq.com 登录 QQ 邮箱
+2. 点顶部 **设置 → 账号与安全（或「账户」）→ 安全设置**
+3. 找到 **POP3/IMAP/SMTP/Exchange/CardDAV 服务**，开启 **IMAP/SMTP 服务**（已开启则点 **生成授权码**），按提示验证后复制生成的 16 位授权码，填到 `QQ_SMTP_PASSWORD`
 
 ### 2. 把网页添加到 iPhone 主屏幕
 
