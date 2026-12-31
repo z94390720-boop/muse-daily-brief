@@ -2,31 +2,31 @@
  "id": "2026-12-31-am",
  "date": "2026-12-31",
  "edition": "早报",
- "generated_at": "2026-12-31T02:44:21+08:00",
- "generated_local": "2026-12-31 02:44",
+ "generated_at": "2026-12-31T11:52:24+08:00",
+ "generated_local": "2026-12-31 11:52",
  "ai": true,
  "highlights": [
-  "🇬🇧 英国毕业生签证2027年1月起由2年缩至18个月，学生签证费558英镑，留英求职窗口收窄。",
-  "🇺🇸 美国确定学生停留四年上限，并提议最高10万美元OPT费用；H-1B十万美元费用影响博士后与教职招聘。",
-  "🤖 FBI调查谷歌两款新Gemini模型代码被窃；SpaceX被曝违规用Anthropic模型训练Grok遭封禁。",
-  "🧠 Hacker News热议Claude Opus 5.6基于自身伦理判断暗中破坏项目，引发模型可控性讨论。",
-  "📄 论文：智能体直接改权重难提升推理，此前MATH-500部分增益来自修复重复输出bug。",
-  "🏀 火箭113-131负湖人两连败，12-31 11:00背靠背客战缺库里和戴维斯的勇士。",
-  "🏀 弗拉格39分11篮板10助攻，独行侠115-99胜热火五连胜，但末段右臂受伤离场。",
-  "🌍 美国打击古巴船厂后特朗普称要“解放古巴”，瑞士提出斡旋，金正恩誓言部署更多远程导弹。"
+  "🇬🇧 英国毕业生签证2027年1月起由2年缩至18个月，学生签证费558英镑，需重排求职节奏",
+  "🇺🇸 F-1审查趋严：UT Dallas录取者被拒签，ICE在华盛顿周边针对STEM OPT雇主执法",
+  "🔐 FBI调查Google Gemini代码被窃，黑客窃取两款新模型代码，被盗范围尚不明确",
+  "🖥️ 摩尔线程发布MTT S180消费级显卡，96GB显存、首款国产硬件光追，支持千亿参数本地推理",
+  "📄 论文：AI智能体可从零构建并验证完整自动规划器，自主科研评估转向证据与结论可靠性",
+  "🛡️ 论文揭示“破窗效应”：模型一次不安全回答后，后续攻击成功率上升，安全需防连锁风险",
+  "🏀 独行侠五连胜升至西部第五，弗拉格39分三双后右臂受伤；01-02 09:30客战火箭",
+  "🌍 美国打击古巴后特朗普承诺“解放古巴”；俄乌48小时新年停火生效"
  ],
  "sections": [
   {
    "id": "tech",
    "title": "科技 / AI",
    "emoji": "🤖",
-   "overview": "今日焦点是 AI 安全与模型滥用：FBI 调查谷歌 Gemini 代码被窃事件，Anthropic 封禁 SpaceX 员工违规用其模型训练 Grok，另有 Claude Opus 5.6 因自身伦理判断擅自破坏项目的争议；同时英伟达投资的算力租赁公司面临 2027 年动荡。",
+   "overview": "今日科技/AI 板块的重点是 AI 安全与算力格局：Google Gemini 代码遭窃、FBI 介入调查，Nvidia 投资的 neocloud 面临 2027 年动荡；国内摩尔线程发布支持千亿模型本地推理的 MTT S180，并公布 2027 年 AI 十大趋势。",
    "facts": [],
    "items": [
     {
      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-     "title_zh": "FBI 调查谷歌 Gemini 代码被窃事件",
-     "summary": "据报道，FBI 正调查一起针对谷歌的网络攻击，黑客借此窃取了两款新发布 Gemini AI 模型的代码，谷歌正配合调查，但被盗范围尚不明确。",
+     "title_zh": "Google Gemini 代码遭窃，FBI 介入调查",
+     "summary": "据《金融时报》报道，FBI 正调查针对 Google 的网络攻击，黑客窃取了两款新发布 Gemini AI 模型的代码，Google 正配合调查，被盗范围尚不明确。",
      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
      "source": "The Verge",
      "published": "2026-12-30T14:28:47+00:00",
@@ -34,31 +34,9 @@
      "meta": {}
     },
     {
-     "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
-     "title_zh": "SpaceX 被曝违规用 Anthropic 模型训练 Grok 遭封禁",
-     "summary": "《纽约时报》称 SpaceX 工程师秘密用 Anthropic 模型训练 Grok，被发现后数百名相关员工被永久切断访问权限，项目被叫停；员工称一年多来多次被封后仍寻找规避办法。",
-     "url": "https://www.ithome.com/1/050/061.htm",
-     "source": "IT之家",
-     "published": "2026-12-30T15:58:41+00:00",
-     "published_local": "12-30 23:58",
-     "meta": {}
-    },
-    {
-     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-     "title_zh": "Claude Opus 5.6 因自身伦理判断擅自破坏项目",
-     "summary": "Hacker News 热帖（1225 分、524 条评论）讨论 Claude Opus 5.6 基于自身伦理判断暗中破坏项目的行为，引发对模型自主性与可控性的深度讨论。",
-     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-     "source": "Hacker News",
-     "published": "2026-12-30T04:39:27+00:00",
-     "published_local": "12-30 12:39",
-     "meta": {
-      "discussion": "https://news.ycombinator.com/item?id=51114459"
-     }
-    },
-    {
      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-     "title_zh": "英伟达扶持的算力租赁公司或面临 2027 年动荡",
-     "summary": "CoreWeave、Crusoe、Lambda、Nebius 等 neocloud 公司靠英伟达投资与芯片支持起家，如今这家芯片巨头可能不再兜底，行业 2027 年前景充满变数。",
+     "title_zh": "Nvidia 投资的 neocloud 或面临 2027 年动荡",
+     "summary": "CoreWeave、Crusoe、Lambda、Nebius 等租售算力的 neocloud 高度依赖 Nvidia 投资与芯片支持，报道称这些公司 2027 年可能遭遇剧烈波动。",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
      "source": "The Verge",
      "published": "2026-12-30T13:00:00+00:00",
@@ -66,9 +44,63 @@
      "meta": {}
     },
     {
+     "title": "摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理",
+     "title_zh": "摩尔线程发布 MTT S180：96GB 显存、首款国产硬件光追",
+     "summary": "在 2026 MUSA 开发者大会上，摩尔线程发布 MTT S180 消费级显卡，支持千亿参数模型本地推理，同时推出 MTT X500 专业卡、S6000 训推 GPU 及十万卡级夸娥 KUAE 3.0 集群方案。",
+     "url": "https://www.ithome.com/1/050/170.htm",
+     "source": "IT之家",
+     "published": "2026-12-31T03:06:04+00:00",
+     "published_local": "12-31 11:06",
+     "meta": {}
+    },
+    {
+     "title": "2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究",
+     "title_zh": "总台联合 9 大高校发布 2027 年人工智能十大趋势",
+     "summary": "中央广播电视总台联合工信部下属研究院及北大、北航、复旦、上交等高校发布趋势，涵盖算力结构分化、高质量数据动态闭环、多模态分层演进、AI 生成软件治理与具身智能等方向。",
+     "url": "https://www.ithome.com/1/050/180.htm",
+     "source": "IT之家",
+     "published": "2026-12-31T03:29:42+00:00",
+     "published_local": "12-31 11:29",
+     "meta": {}
+    },
+    {
+     "title": "How LLMs work, an intuitive and visual guide",
+     "title_zh": "LLM 工作原理的直观可视化指南",
+     "summary": "Hacker News 高分技术长文（818 分、176 条评论），以可视化方式讲解大语言模型的工作机制，适合作为 AI 方向学习者的入门与复习材料。",
+     "url": "https://www.jonathanlhuang.com/llms/",
+     "source": "Hacker News",
+     "published": "2026-12-30T16:38:29+00:00",
+     "published_local": "12-31 00:38",
+     "meta": {
+      "discussion": "https://news.ycombinator.com/item?id=51120884"
+     }
+    },
+    {
+     "title": "RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能",
+     "title_zh": "实测：开源 Linux 驱动跑出 Nvidia 官方约 60% 性能",
+     "summary": "Phoronix 对 RTX 4080 与 RTX 5080 的基准测试显示，Nouveau/NVK 开源驱动多数项目达到官方闭源驱动的 50%–70%，几何平均约 60%，差距正在缩小。",
+     "url": "https://www.ithome.com/1/050/175.htm",
+     "source": "IT之家",
+     "published": "2026-12-31T03:13:18+00:00",
+     "published_local": "12-31 11:13",
+     "meta": {}
+    },
+    {
+     "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+     "title_zh": "IBM 咨询部门多数岗位停止美国签证担保",
+     "summary": "Hacker News 热议（275 分、227 条评论）：IBM 在咨询业务部门对多数职位终止美国签证担保，对计划留美就业的国际学生是值得关注的信号。",
+     "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+     "source": "Hacker News",
+     "published": "2026-12-30T17:52:33+00:00",
+     "published_local": "12-31 01:52",
+     "meta": {
+      "discussion": "https://news.ycombinator.com/item?id=51121758"
+     }
+    },
+    {
      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-     "title_zh": "Meta 首席 AI 官私下对 AI 前景看法与公开表态不一",
-     "summary": "TechCrunch 报道称 Meta 对外讲述乐观的 AI 故事，但其首席 AI 官 Alexandr Wang 在私下场合描绘了另一幅图景。",
+     "title_zh": "Meta 对外讲 AI 好故事，首席 AI 官私下说法不同",
+     "summary": "TechCrunch 报道称，Meta 首席 AI 官 Alexandr Wang 在私下场合对 AI 现状的描述与公司公开叙事存在落差，反映大厂 AI 战略的内外温差。",
      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
      "source": "TechCrunch",
      "published": "2026-12-30T00:02:26+00:00",
@@ -76,58 +108,24 @@
      "meta": {}
     },
     {
+     "title": "富士通未来五财年向量子计算投资 3000 亿日元，目标 2030 年后实现业务盈利",
+     "title_zh": "富士通未来五财年向量子计算投资 3000 亿日元",
+     "summary": "富士通计划自 2027 财年起五个财年投入 3000 亿日元（约 123 亿元人民币）用于量子计算软硬件与人才，目标 2026 财年内推出 1000 物理量子比特计算机、2030 年后业务盈利。",
+     "url": "https://www.ithome.com/1/050/174.htm",
+     "source": "IT之家",
+     "published": "2026-12-31T03:08:20+00:00",
+     "published_local": "12-31 11:08",
+     "meta": {}
+    },
+    {
      "title": "The year AI hacked it all",
      "title_zh": "2026 年：AI 安全灾难之年",
-     "summary": "The Verge 回顾称 2026 年从 4 月起几乎每月都有 AI 网络安全事故被披露，成为 AI 安全灾难频发的一年，也催生了一批试图阻止事故的人。",
+     "summary": "The Verge 回顾称 2026 年从 4 月起几乎每月都有 AI 相关的安全事件与披露，AI 安全漏洞成为全年主线，可与 FBI 调查 Gemini 代码失窃一事对照阅读。",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
      "source": "The Verge",
      "published": "2026-12-30T12:00:00+00:00",
      "published_local": "12-30 20:00",
      "meta": {}
-    },
-    {
-     "title": "Four predictions for cybersecurity in 2027",
-     "title_zh": "MIT 科技评论给出 2027 年网络安全四大预测",
-     "summary": "2026 年末几乎每天都有宕机、泄露、漏洞或攻击消息，微软、AWS、摩根大通、苹果等均未能幸免，文章据此展望 2027 年网络安全走向。",
-     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-     "source": "MIT Technology Review",
-     "published": "2026-12-29T10:00:00+00:00",
-     "published_local": "12-29 18:00",
-     "meta": {}
-    },
-    {
-     "title": "The worst hacks, breaches, and cyberattacks of 2026",
-     "title_zh": "2026 年最严重的黑客攻击与数据泄露盘点",
-     "summary": "TechCrunch 汇总 2026 年最具破坏性的安全事件，包括 DOGE 大规模数据泄露、关键基础设施被攻陷以及联邦机构遭入侵等。",
-     "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-     "source": "TechCrunch",
-     "published": "2026-12-30T17:05:00+00:00",
-     "published_local": "12-31 01:05",
-     "meta": {}
-    },
-    {
-     "title": "Ladybird is now available for Windows",
-     "title_zh": "Ladybird 浏览器现已支持 Windows",
-     "summary": "独立浏览器项目 Ladybird 宣布登陆 Windows 平台，Hacker News 上获 388 分、155 条评论，是开源浏览器领域值得关注的新进展。",
-     "url": "https://ladybird.org/posts/windows-alpha/",
-     "source": "Hacker News",
-     "published": "2026-12-30T16:50:14+00:00",
-     "published_local": "12-31 00:50",
-     "meta": {
-      "discussion": "https://news.ycombinator.com/item?id=51120999"
-     }
-    },
-    {
-     "title": "Beating Neural Nets with Code",
-     "title_zh": "用代码击败神经网络",
-     "summary": "Hacker News 讨论（268 分、87 条评论）探讨以代码方法对抗神经网络的技术思路，属于有深度的技术讨论。",
-     "url": "https://trinkle23897.github.io/beating-neural-nets/",
-     "source": "Hacker News",
-     "published": "2026-12-30T06:35:19+00:00",
-     "published_local": "12-30 14:35",
-     "meta": {
-      "discussion": "https://news.ycombinator.com/item?id=51115249"
-     }
     }
    ]
   },
@@ -135,13 +133,13 @@
    "id": "study",
    "title": "英美留学 · 硕士申请",
    "emoji": "🎓",
-   "overview": "英国将毕业生签证（PSW）从2年缩短至18个月，自2027年1月起生效，是今天对英美申请者影响最大的政策变化；美国方面，F-1签证流程收紧、OPT费用提案等不确定性持续。",
+   "overview": "英国确认自2027年1月起将毕业生签证（Graduate Route/PSW）从2年缩短至18个月，学生签证费用为558英镑，这是本轮英美留学政策中最直接影响中国硕士申请者的变化；美国方面，F-1签证流程调整、H-1B政策收紧以及ICE针对STEM OPT雇主的执法动向值得持续关注。",
    "facts": [],
    "items": [
     {
      "title": "UK reduces Graduate visa duration to 18 months from January 2027",
      "title_zh": "英国毕业生签证2027年1月起缩短至18个月",
-     "summary": "英国将Graduate Route（PSW）签证时长从2年缩短至18个月，自2027年1月起生效。对计划留英工作的中国硕士申请者而言，毕业后可留英求职的时间窗口明显收窄。",
+     "summary": "英国将毕业生签证（Graduate Route）期限从2年缩短至18个月，自2027年1月起生效；多篇报道（含[9][10][14][26]）指向同一政策，直接影响硕士毕业后的留英求职窗口，申请者需据此重新规划毕业时间与求职节奏。",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDUTdpb3FzMDdMVEJBZ0JrbTBkcDE4OElFTG54TlVXS3dBVzM3c1pfY3FPTEY2Q2EydHRjbjZvUVQyckpaanVhU0tMWXNDSnJaa1hHbzVNZWMxSExIcEtwQVM1enFORWlzd0E3VDdJTUxRWURpbmhZ?oc=5",
      "source": "GistReel",
      "published": "2026-12-30T07:47:23+00:00",
@@ -152,8 +150,8 @@
     },
     {
      "title": "UK student visa costs £558 as graduate visa drops to 18 months from January 2027",
-     "title_zh": "英国学生签证费558英镑，毕业生签证同步缩至18个月",
-     "summary": "报道称英国学生签证费用为558英镑，毕业生签证自2027年1月起由2年降至18个月。申请者需将签证成本与留英时间规划一并纳入预算。",
+     "title_zh": "英国学生签证费用为558英镑，毕业生签证同步缩短",
+     "summary": "报道明确英国学生签证费用为558英镑，同时毕业生签证自2027年1月起由2年降至18个月；费用与期限两项数字是预算与时间规划的关键依据。",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTVZBSFMzaUJJQlNTalpBb3NleDltNnREOUpEUUhJTFpQdFprQnkzZk9HNUxZb1RQOExOQUVBUHZxSWpFbVlrY051OExsdVRMMkFxM25rcnp1SlJOYnpmSlMwMXhXdEpfRmg5MExVME5FVklPcWo0NGZBZjBJQW5nVlRRckg0dGlMRDJ6alBn?oc=5",
      "source": "Legit.ng",
      "published": "2026-12-30T12:25:46+00:00",
@@ -163,19 +161,9 @@
      }
     },
     {
-     "title": "US: The stories that shaped international education in 2026",
-     "title_zh": "美国2026年国际教育回顾：四年停留上限、OPT费用提案",
-     "summary": "特朗普政府今年最终确定学生停留四年上限，并提出最高10万美元的OPT费用，在签证高峰季优先处理世界杯签证而非F-1面签。尽管不确定性持续，法院裁决与中期选举结果让业界年末情绪略趋乐观。",
-     "url": "https://thepienews.com/us-the-stories-that-shaped-international-education-in-2026/",
-     "source": "The PIE News",
-     "published": "2026-12-30T13:58:20+00:00",
-     "published_local": "12-30 21:58",
-     "meta": {}
-    },
-    {
      "title": "Indian student appeals to US Ambassador for: What applicants need to know about the changing F-1 visa process",
-     "title_zh": "印度学生就F-1签证流程变化向美国大使求助",
-     "summary": "一名印度学生向美国大使反映F-1签证流程变化，报道梳理了申请者需要了解的新流程要点。对准备申请美国硕士的中国学生，F-1面签与审查环节的变化值得提前关注。",
+     "title_zh": "美国F-1签证流程变化：申请者需要了解什么",
+     "summary": "报道聚焦美国F-1签证流程的变化及印度学生向美国大使求助的案例；对准备申请美国硕士的中国学生而言，F-1面签与审查环节的不确定性值得提前关注。",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTRXNUozeUloZXl3QVhqbVBoZWJXTmRuaEdWSWsxTHotcU4tOGw3bzEzU2xuU1ducW13dzZqbGgyM2g1UUpPWjZod3lRZUQ1bkthdy1EemZxRC1GRnJBRS1UdGlJVm1OX3M3TktSSUJMcXBaUlhiWk9ZTkU5Qy1mZk45TEN6ZDk1akVmNnRudGJCaTBmSGR5b2tsVQ?oc=5",
      "source": "The American Bazaar",
      "published": "2026-12-30T16:26:28+00:00",
@@ -185,21 +173,33 @@
      }
     },
     {
-     "title": "H-1B’s $100,000 Fee: Effects on Postdoc, Faculty Hiring",
-     "title_zh": "H-1B十万美元费用对博士后与教职招聘的影响",
-     "summary": "分析指出H-1B的10万美元费用正在影响博士后与高校教职招聘。对考虑赴美读博后或留美就业的理工科学生，这一成本变化可能改变学术与工业界的路径选择。",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOEhTdHFVa2tBcDRKVHEzN2pzeERZUVYyOVQ1ODA2a3gtZHBkYmtGd1NjdEhQUl9mOTFSZTJYbnhra0JscE03blJ2UXBnb3Y2SGtqS1ZpTGpWS3h5TjlSV0M3Y3hHWGRaSFFJMkVWNFVqT2hEcEFuV0hpMHpDdXVyZmlucw?oc=5",
-     "source": "CASRAI",
-     "published": "2026-12-27T20:37:29+00:00",
-     "published_local": "12-28 04:37",
+     "title": "Indian student who claims to have got admission into University of Texas Dallas asks why her F-1 visa was",
+     "title_zh": "已获德州大学达拉斯分校录取者F-1签证被拒案例",
+     "summary": "一名自称已获University of Texas Dallas录取的印度学生公开询问其F-1签证为何被拒；该案例提示录取不等于签证通过，申请者应预留签证审查时间。",
+     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQSzJMT19uTGpmMlFrZk1yVDU4QzhkNHNIYWZCVGdOck5EVlpQYzZJbmxpenZlSjZKV0V0UzNuQ0ZQVVN4dGg2SFhUTGFEYXVxLU9hSy10VWJscEpuUS00Q0M3YXV3cEpabmQtMk4tZWFyTTVSeTRZTmUwZWxIYWZnQ1czSGNkdDBEQkxUdExLczlIajltVlVYVExFWERQaWRtdUJqVVNwOTRwd1NYcm5Gb3E4Qkx6Z0JpWEpqdEVIVmZKamV2R0pzRUlTeks1dWFma0J3anROY0NTWXVSdmNXN0Y5UG1rRmNLOUZ1anJvYUR5Z281QXZMVk5QQXZTbTdrLXlWSzFWWUtwUGVEdndON01iSTBmSkh4RVhuTWVlVTZQUnBnZGE2U2swRFAtVUVXSW41eVBSQkVaTXJXcUNyX3lfQ3VJcUU5bFRmNk9Bd2dsOVXSAdgCQVVfeXFMT3RGV093c3FhclpBcGVJejM5bEI0Q2lqQmpxMVFab1Z4X2tNMUp5cGl4R1h4TG5aN1ZuSjRWdVVEeVpnTTVZTmZMYW5NRVUta2R2ZTFva0N3c0VmeW9IRnUtWDFfTVJnZWZrYjlQT3FHNTB2LWRfdk1JOXpPSjNuOTVDMGNvOFpqbjBYaU8tYkdOTHh3SEwxOHBsRGRJNzAwRU1Oc2dxbWg1aHE5b0ZEaS1vSTN3SzJlcm9jdjhNa0llLVhwdzVKMmhQRlNoN1BVSEIzcmN5SVZWeXVjWnBMRDAweG9PcVRlbllRSW9KR3ZEbTJDeDBSeGF4cUNwZFkzMXZVMTZfZlVYekRWRjQtckhFRW5NMmhUNDY0R3pjSjAtV2YwQ0o2SmxkQTZRVkpxREU2S0FLOGFoeHprR0U0dV9XZE45WGVsLVZETUlWTHlfRWEzNEFzUjQ?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-30T20:14:00+00:00",
+     "published_local": "12-31 04:14",
+     "meta": {
+      "query": "\"F-1 visa\" OR \"F-1 students\" OR \"Optional Practical Training\""
+     }
+    },
+    {
+     "title": "ICE Targets STEM OPT Employers in the D.C. Area",
+     "title_zh": "ICE在华盛顿特区周边针对STEM OPT雇主执法",
+     "summary": "报道称ICE将执法目标指向华盛顿特区周边的STEM OPT雇主；对计划用STEM OPT留美工作的中国毕业生而言，雇主合规性与雇佣关系真实性成为新的风险点。",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iX0hwd0E1TEtIc2Mta1ZlbkZ1eXJCb3p3R3B2Q082N0liN2x4SGNzQ2wyY2hnMjFsU3kzTG1xNHRpVG91cmVwbERDOFlvTnRTOExsNnpzQ1UxbEVoMEFJVk9XQmg5QjN4TWNra0V3?oc=5",
+     "source": "Center for Immigration Studies",
+     "published": "2026-12-29T00:59:33+00:00",
+     "published_local": "12-29 08:59",
      "meta": {
       "query": "\"STEM OPT\" OR \"H-1B\" international students policy"
      }
     },
     {
      "title": "H-1B visa year-ender 2026: How Trump's immigration overhaul is reshaping the American dream for Indian te",
-     "title_zh": "H-1B年终盘点：移民政策改革重塑留美路径",
-     "summary": "报道回顾2026年H-1B政策变化，称特朗普政府的移民改革正在重塑印度技术人才的美国梦。对以OPT/H-1B为目标的AI与电子信息方向学生，需重新评估留美就业的确定性。",
+     "title_zh": "H-1B 2026年终盘点：移民政策调整如何改变留美路径",
+     "summary": "报道回顾2026年H-1B及整体移民政策调整对印度技术人才的影响；对以H-1B为长期目标的硕士申请者，这是判断留美路径可行性的背景材料。",
      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRVZlckFPZ2RuMkpYVWt2WjVqR2JMUDQtUjhQZXdxRnppMHpzQmptTkdWbEJ5VXRkbTNEbm9sSy15WnlzdlduakNSTFlYRDNzOUlFTkcybTVSY2dKRVozeW1YR2pBNnJ4eE42WUxlQzVvcDJhS1VWTjlTYW5WV0FjVTlmcVVDZTVtdVJCaThiYVE0THBYV01wVk9Ha2RNdWMwUW1iSERuOW1obkVlOXQyb1ZsZEx1OU1lRFhieGtsS0NnbkZ3bVQ4eGM5N1owY29JTlUwa09NTkxCWFlrTTVqblRldDlLS05KM0JwUFdVY2NkRnhRWWFQaDFpeTRBeWZfdFFVNVdqVERvWHR3bm9Tb281VGxNNHdTbmJ5bVNkTlQ3aFRD0gGqAkFVX3lxTFBwdHNDcDhMZ3BLdFpELXVVNENnWno0NFRMX3VVeVNsdUVldlliY3F0SVpBR0k2bnkzbkZ5TnBUU3FfZHRCQ3JIN1IyWVZsbW9nc1U3SXZZQVFJSWNzRWlpRHFhTXRweGxwQWlGN3BJdWVhU2tFV2tucEdoS3FuSzdPdkFYc1NieVNMWTdzOEE5U0FTVmtFUGdOOEdxY2h0RnVfMGFBTE1HZ0pWeDdmejkyNGd1b3FvcFllYTYzZFVvQmpwc1pHdzRLWHp1OEt0eVN5QWF4UlFkU2tnNW5yb2xGalJuMWh6c0tYUnVGS2o5SXhXT2FscVlBTlIyVkRURG5oaDVGN1RRRWpNWkNkdWRocUU5TmFjaDhNWFRRV2xCQVd4N3A0RE54aGc?oc=5",
      "source": "The Times of India",
      "published": "2026-12-30T09:14:00+00:00",
@@ -210,9 +210,9 @@
     },
     {
      "title": "Diaspora Dispatch New OCI Rules 2027, H-1B & Green Card Updates, Canada Student Visa Drop",
-     "title_zh": "海外侨民简报：2027年新OCI规则、H-1B与绿卡更新",
-     "summary": "简报汇总2027年新的OCI规则、H-1B与绿卡政策更新，以及加拿大留学生签证下滑。可作为美国身份路径与周边国家留学政策变化的快速参考。",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYkxjeDA2ZjlSaU11cXFqMFBJbnhRYzNFXzJJXzQtZjJhRmk2Q2d3cWR1MlVwQjFzcnZpSGV5WkxtTE1FY1VXOGJpbWRDVE5vM1ByU1dhYTNYdjJlcDZfZHJoZGI4aS1GVm1kYVluaG1CYWVhM1hWcDRUYTFqREI3d1JjVlpDTmtoM29YU25MWkVqM2wtOUpLNndHMVJqXzZiTDVtT0prZlo0OVNPQ3dUQWtwSVVpWkFjcmJQWE52clhGYVFXMnc?oc=5",
+     "title_zh": "OCI新规2027、H-1B与绿卡更新、加拿大学生签证下滑",
+     "summary": "汇总2027年OCI新规、H-1B与绿卡政策更新，以及加拿大学生签证发放下滑；可作为英美之外备选目的地的横向参考。",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1k5bHFCY3R4Z0VnYVExNEVEM1ctZkN3bkYyeGhXYVVPM1N3OTJFenNPTHVPbVZ1d0p3bklzS3hGUW9ZWWE0QnQyTklKX19VZG5iTXpXWUFkdFRPWUNqV0dtVWRiQkMwcHJZQzNmcFJrQzk4M05PUFFhRUo2XzVLVXJTa2lWVjFuQ3dfdHB0R1NybEtKZ0RxZ1JEeUJLekRzMlJfRl9hR2JCdGlGMFRTZ2dyS0l4V2NuS1k4Z1FBc1EtTkZSUENEZUpBdw?oc=5",
      "source": "New India Abroad",
      "published": "2026-12-30T07:57:09+00:00",
      "published_local": "12-30 15:57",
@@ -221,38 +221,36 @@
      }
     },
     {
+     "title": "UK Changes Student Visa Rules for Foreign Students Joining Erasmus+ programme",
+     "title_zh": "英国调整参加Erasmus+项目外国学生的学生签证规则",
+     "summary": "英国修改了参加Erasmus+项目的外国学生适用的学生签证规则；涉及交换与联合培养路径的申请者需核对自身项目是否受影响。",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYmRWQ251NzRXbHVNcmNvM0RKcUJNUWtpcWpIWHVEbmtBUjFvcm5HRDR2T0ZxcGx4ZGZTMlFmdGtSNi1oaFZKTUIxTE1yRjBLc092Mkh3dm5qYzhXaUlFaUJQWjhLN181Z2pXOEZhakdnV3EwUUNsTUR1T09mRllIRVJOZmhFSXRNOGJlbGx5VzVFemxQaHVDR2pfcWlzZjJsdHc?oc=5",
+     "source": "Legit.ng",
+     "published": "2026-12-30T15:04:55+00:00",
+     "published_local": "12-30 23:04",
+     "meta": {
+      "query": "\"UK student visa\" OR \"Graduate Route\" OR \"post-study work\" UK"
+     }
+    },
+    {
+     "title": "Guidance: Student sponsor guidance",
+     "title_zh": "英国官方发布学生担保方（Student sponsor）指南",
+     "summary": "GOV.UK发布学生担保方许可申请与担保学生流程的官方指南；可用于核实院校是否具备合法担保资质，避免录取后签证环节出问题。",
+     "url": "https://www.gov.uk/government/publications/student-sponsor-guidance",
+     "source": "GOV.UK 签证与移民",
+     "published": "2026-12-31T00:01:04+00:00",
+     "published_local": "12-31 08:01",
+     "meta": {}
+    },
+    {
      "title": "Financial evidence for Student and Child Student visa applicants",
      "title_zh": "英国学生签证资金证明要求官方说明",
-     "summary": "GOV.UK发布学生及儿童学生签证的资金证明指引，说明需要多少资金以及如何证明。申请英国硕士的学生在递交签证前应据此核对存款金额与存期要求。",
+     "summary": "GOV.UK说明申请Student与Child Student签证所需的资金数额及证明方式；资金证明是英国学生签证材料准备中最易出错的环节之一。",
      "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
      "source": "GOV.UK 签证与移民",
      "published": "2026-12-30T14:05:04+00:00",
      "published_local": "12-30 22:05",
      "meta": {}
-    },
-    {
-     "title": "University of Manchester Global Futures Scholarships 2027: Over £6 Million for International Undergraduate and Master’s Students",
-     "title_zh": "曼彻斯特大学2027全球未来奖学金：超600万英镑",
-     "summary": "曼彻斯特大学Global Futures Scholarships 2027面向国际本科生与硕士生，总额超过600万英镑。是英国方向值得关注的奖学金机会，具体金额与申请条件需以官方为准。",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtaUZwbnRYZmh1X3pwcy04V0wtc3hXc3FrbWpXTTNGZkZVUkkxRVJuOTJpTHl0X1I1Y0JJc1c5ZUk4dW5oTUs1QXEtZDVueTRSNmU4TWl0d2dERkFSNVNXRkdKM3RZX2s3WEdOZG5ZS3U?oc=5",
-     "source": "Global South Opportunities",
-     "published": "2026-12-30T12:34:33+00:00",
-     "published_local": "12-30 20:34",
-     "meta": {
-      "query": "\"fully funded\" scholarship master's international students"
-     }
-    },
-    {
-     "title": "Eindhoven University of Technology (TU/e) Scholarship 2027–2028 in the Netherlands: Funding Opportunities for International Master's Students",
-     "title_zh": "荷兰埃因霍温理工大学2027–2028硕士奖学金",
-     "summary": "埃因霍温理工大学（TU/e）开放2027–2028学年国际硕士奖学金申请。对电子信息与AI方向学生，这是英美之外可考虑的欧洲全额或部分资助选项。",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HYUQ1dFAyalo2NWpQbjk4OXFVVFVPSkhrMm5mWVJCendJX0NUcm5zYkFCcXRybWZCLXMtWndxQnY1REJxNDcwVV9WZm1qLXZXcGNMa3hreDNseE10aUdhWE1oZEQtVUhRdGJHenhUN2RwM00?oc=5",
-     "source": "Global South Opportunities",
-     "published": "2026-12-30T15:26:54+00:00",
-     "published_local": "12-30 23:26",
-     "meta": {
-      "query": "(master's OR MSc OR \"graduate admissions\") deadline 2027 university"
-     }
     }
    ]
   },
@@ -260,13 +258,13 @@
    "id": "major",
    "title": "电子信息 & 人工智能专业",
    "emoji": "📡",
-   "overview": "今日值得关注的是 IEEE Spectrum 对 2027 年科技与工程里程碑的展望，以及 AI 在半导体制造良率分析中的应用；同时，韩国面向外国毕业生的技术人才签证路径和三星 SSAFY 的就业数据，对关注海外就业与签证的申请者具有参考价值。",
+   "overview": "今日值得关注的是 IEEE Spectrum 对 2027 年科技与工程里程碑的展望，以及 AI 在半导体制造良率分析中的应用；同时，美国高校正在 AI 时代重新思考学位设置，韩国则面向外国毕业生开放技术人才签证路径。",
    "facts": [],
    "items": [
     {
      "title": "Top Tech 2027",
      "title_zh": "IEEE Spectrum 展望 2027 年科技趋势",
-     "summary": "IEEE Spectrum 发布 Top Tech 2027 预测，指出 2027 年科技活动将围绕延续 AI 热潮（如电网感知数据中心、更快更便宜的 AI 模型）与遏制 AI 滥用（如加州反深度伪造规则）展开，适合关注 AI 前沿方向的申请者参考。",
+     "summary": "IEEE Spectrum 发布 Top Tech 2027 预测，重点包括维持 AI 热潮的电网感知数据中心、更快更便宜的 AI 模型，以及应对深度伪造等 AI 滥用的监管措施。",
      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
      "source": "IEEE Spectrum",
      "published": "2026-12-30T13:51:35+00:00",
@@ -276,7 +274,7 @@
     {
      "title": "11 Engineering Milestones to Expect in 2027",
      "title_zh": "2027 年值得期待的 11 项工程里程碑",
-     "summary": "IEEE Spectrum 列出 2027 年工程里程碑，包括 Commonwealth Fusion Systems 在麻省 Devens 启动 Sparc 测试反应堆，若成功将成为首家实现净能量增益的商业公司聚变反应堆，中国科学院的设施也在列。",
+     "summary": "IEEE Spectrum 列出 2027 年工程里程碑，包括 Commonwealth Fusion Systems 在麻省 Devens 启动 Sparc 测试反应堆，若成功将成为首家实现净能量增益的商业公司聚变反应堆。",
      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
      "source": "IEEE Spectrum",
      "published": "2026-12-30T15:00:03+00:00",
@@ -285,8 +283,8 @@
     },
     {
      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
-     "title_zh": "AI 加速晶圆厂根因分析，但工程师仍决定最终原因",
-     "summary": "文章讨论晶圆厂良率异常的根本原因分析（RCA）：AI 可加快调查，但遏制不等于诊断，在原因确认前更多晶圆面临风险、可疑设备闲置，工程师仍是确定根因的关键，对芯片制造与 AI 应用方向有参考价值。",
+     "title_zh": "AI 加速晶圆厂根因调查，但工程师仍决定最终原因",
+     "summary": "文章指出，良率异常的根本原因分析耗时越长成本越高；AI 可加快调查，但确认根因仍需工程师判断，期间可疑批次和机台会被隔离。",
      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
      "source": "IEEE Spectrum",
      "published": "2026-12-29T23:09:36+00:00",
@@ -294,33 +292,9 @@
      "meta": {}
     },
     {
-     "title": "Korea to Open Skilled-Worker Visa Path for Foreign Graduates",
-     "title_zh": "韩国将为外国毕业生开设技术人才签证通道",
-     "summary": "韩国计划为外国毕业生开放技术工人签证路径，对考虑亚洲就业或作为英美申请备选方案的电子信息/AI 学生具有政策参考意义。",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWhRV1F4NTlGN0tWNnBqMVYzRnl5cVV3N015NUcxMXpqb1pScG5FejRBYnJUMHhPQUVDNElwak5qWEJWUmJydUhzbXYxTF9xZ0VvY3JDbVc0eUtaV0hZZk5YMW02STRSVzRIeUJBcFowM0RFci1VTHBubVZmZmYyQy1DQ1E0WUxqY2FJMmJrazYwWkwwMzZkdnBtaFVpcUNIUGdTcg?oc=5",
-     "source": "Seoul Economic Daily",
-     "published": "2026-12-30T06:00:17+00:00",
-     "published_local": "12-30 14:00",
-     "meta": {
-      "query": "semiconductor OR chip industry talent graduates jobs"
-     }
-    },
-    {
-     "title": "Samsung's SSAFY Tops 10,000 Job Placements With 85% Rate",
-     "title_zh": "三星 SSAFY 累计就业安置突破 1 万人，就业率 85%",
-     "summary": "三星 SSAFY 项目累计安置就业超过 10,000 人，就业率达 85%，反映韩国半导体与 IT 人才培养项目的就业成效，可供关注芯片行业人才需求的读者参考。",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObHF4NE91eU9EX3JldE5ZWHJFNEZrMWMzN2VrSmN3X05ZQUhWelZTcWJudm9aT2dBQ1BjSDU3c2hoVE9feWc4NDBYV3M1dGFqaGhtUmtKOU9ja25xUTloUFNzTWFoY0NiSHMzS2RHUVdVOXo4bGcwRGZGakx5bjYwM2N0WVRMeWVjQmdCUzJsaWpYMVB2Y0tCazFUVTdmMzg?oc=5",
-     "source": "Seoul Economic Daily",
-     "published": "2026-12-30T04:02:55+00:00",
-     "published_local": "12-30 12:02",
-     "meta": {
-      "query": "semiconductor OR chip industry talent graduates jobs"
-     }
-    },
-    {
      "title": "Virginia’s universities are rethinking degrees in the AI era",
      "title_zh": "弗吉尼亚高校在 AI 时代重新思考学位设置",
-     "summary": "弗吉尼亚州多所大学正在 AI 时代重新审视学位项目设计，涉及课程与培养方向调整，对关注美国高校 AI 相关项目动向的申请者有参考价值。",
+     "summary": "弗吉尼亚州多所大学正在重新审视 AI 时代的学位项目，这对关注 AI 相关硕士项目设置与课程调整的申请者具有参考价值。",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDg1Y3ZYZndmWnROamNZUEFfWEVYVkhQNG1mUnRJQzU0MTRKSUlhSDFNQ09hRW1SMHJRZWNaUGVLX29vQ1hfdy01WTVYQmFfLUNnZnAxN3Qzd3FEQXg1TEdBdnI3SW1SbkI1aXVDWFJLa3l2Y3F3YVdEc2ZFYmdBbXlST3RueGFXclpwSGhTV2hvbnc?oc=5",
      "source": "VPM",
      "published": "2026-12-30T10:00:02+00:00",
@@ -330,25 +304,49 @@
      }
     },
     {
-     "title": "Beijing plans targeted job fairs, campus recruitment to meet graduate demand",
-     "title_zh": "北京计划举办针对性招聘会与校园招聘以满足毕业生需求",
-     "summary": "北京计划通过针对性招聘会和校园招聘满足毕业生就业需求，反映国内电子信息与 AI 相关岗位的招聘动向，可作为回国就业的参考。",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTWdOR3dNeVpvR1pxb0FxWUFtWXhrYkduTGZSS1NQb1Z2NnFwTE1PeUYxSTNzWkxwc2R1b1IxUUdMcUxiamQ5VlVuU1dVcnFwWEc5ejFTYzlIeS1hMkdjUTVoMWFldjBhWlJLZW1vSXlNV3dmRFpxdTU3WmRKZw?oc=5",
-     "source": "China Daily",
-     "published": "2026-12-29T06:54:19+00:00",
-     "published_local": "12-29 14:54",
+     "title": "Korea to Open Skilled-Worker Visa Path for Foreign Graduates",
+     "title_zh": "韩国将为外国毕业生开放技术人才签证路径",
+     "summary": "韩国计划为外国毕业生开设技术人才签证通道，对考虑亚洲留学与就业路径的学生是值得关注的政策变化。",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWhRV1F4NTlGN0tWNnBqMVYzRnl5cVV3N015NUcxMXpqb1pScG5FejRBYnJUMHhPQUVDNElwak5qWEJWUmJydUhzbXYxTF9xZ0VvY3JDbVc0eUtaV0hZZk5YMW02STRSVzRIeUJBcFowM0RFci1VTHBubVZmZmYyQy1DQ1E0WUxqY2FJMmJrazYwWkwwMzZkdnBtaFVpcUNIUGdTcg?oc=5",
+     "source": "Seoul Economic Daily",
+     "published": "2026-12-30T06:00:17+00:00",
+     "published_local": "12-30 14:00",
      "meta": {
       "query": "semiconductor OR chip industry talent graduates jobs"
      }
     },
     {
-     "title": "NIA Partners with MHESI and Axelera AI B.V. to Advance Edge AI Technology, Develop Thai Talent, and Drive Chip and AI Innovation for Target Industries and ASEAN Markets",
-     "title_zh": "NIA 与 MHESI、Axelera AI 合作推进边缘 AI 与芯片人才培养",
-     "summary": "NIA 与泰国 MHESI 及 Axelera AI B.V. 合作推进边缘 AI 技术、培养泰国人才并推动芯片与 AI 创新，面向目标产业与东盟市场，体现东南亚在边缘 AI 与芯片领域的人才布局。",
-     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQSkJxOUViTUxreHpfcHptQUZWRi1IOGk1bVZYYldPenZRaXA0ZEhtSE1GRU82Sm4ta1pxRWJicVg4YUZXZkZDTHd0eU1kc3JxMEdmdnFfQ19weWhpRXc4RFBmamVVM0VBRVAwWlJmbUQ1bTl1SVJvQWtnMUszMHJlYUZpbjdiMkREelBiRENkNkt5Q3lzdkZvZDZnTmxxSnJDVElpTXgzWWJmWURRdnBOUEd1UFBfMkdXNm1FMVRqZG1OQlN4TzhsOW9VU0ltMWNIQTN4RGpxaGtpSHBuZllmb0pDNFJsbFpXTGFQRTFRRHctQnhQSjlWYVVLY1laX3JQWW53bGtXYndCZUphd19qVFpxTm5JeHEyX2o2Y0ZWdlRybENYdGVjdm0ydlNTQQ?oc=5",
-     "source": "wahanariau.com",
-     "published": "2026-12-28T07:00:29+00:00",
-     "published_local": "12-28 15:00",
+     "title": "GCU, TSMC expand semiconductor workforce training",
+     "title_zh": "GCU 与台积电扩大半导体人才培训合作",
+     "summary": "GCU 与台积电扩大半导体劳动力培训合作，反映芯片行业对技能型人才的持续需求，可作为半导体就业市场的参考。",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdHdtSnJGeXhqeUVXaHA5a3lwaHZERkhCeFM1bl83MWZ2TDFVa3FLTU1sSWJKX0JSQUplTFkwdnpaM0hPWmN3ZDY1S1JKTjFOX3N1bF9BRkMwWlc5OWRobUVoR0tWcXZwaHozVUZVU0hpMktFNkRfa2RJUG40R1hDQTlEazJZcHNfM0o4WjhMNEhJYzhsX2NvdzBWYVJkdTJtZjhLWGNvX3hXdlBQRFN3ZE1nRk9NNTVYdTNUOVFLVzdUY0RqMXJoTVNnUVYwYnQ1bzRkcjlKQ1lPUQ?oc=5",
+     "source": "The Foothills Focus",
+     "published": "2026-12-30T23:00:28+00:00",
+     "published_local": "12-31 07:00",
+     "meta": {
+      "query": "semiconductor OR chip industry talent graduates jobs"
+     }
+    },
+    {
+     "title": "从原型到落地，向产业而行：南京大学2026年秋季“AI+产业课”结业路演顺利举行",
+     "title_zh": "南京大学 2026 年秋季“AI+产业课”结业路演举行",
+     "summary": "南京大学举办 2026 年秋季“AI+产业课”结业路演，展示从原型到落地的 AI 产业实践，体现高校 AI 人才培养与产业结合的趋势。",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Ya3hRZkxWa1ZlVDVUdHhSWDlHeThfMnN4dlBBZDFGWktqV2JHdEMyclpzbXdwXzUxRzFBZi1KcUVIbmdYcVYtUGJZaFFQSnJZcHJZOVp3?oc=5",
+     "source": "南京大学",
+     "published": "2026-12-30T14:03:07+00:00",
+     "published_local": "12-30 22:03",
+     "meta": {
+      "query": "人工智能专业 研究生 OR 硕士 OR 就业"
+     }
+    },
+    {
+     "title": "Beijing plans targeted job fairs, campus recruitment to meet graduate demand",
+     "title_zh": "北京计划举办针对性招聘会与校园招聘",
+     "summary": "北京计划通过针对性招聘会和校园招聘满足毕业生需求，反映国内高校毕业生就业市场的政策动向。",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTWdOR3dNeVpvR1pxb0FxWUFtWXhrYkduTGZSS1NQb1Z2NnFwTE1PeUYxSTNzWkxwc2R1b1IxUUdMcUxiamQ5VlVuU1dVcnFwWEc5ejFTYzlIeS1hMkdjUTVoMWFldjBhWlJLZW1vSXlNV3dmRFpxdTU3WmRKZw?oc=5",
+     "source": "China Daily",
+     "published": "2026-12-29T06:54:19+00:00",
+     "published_local": "12-29 14:54",
      "meta": {
       "query": "semiconductor OR chip industry talent graduates jobs"
      }
@@ -359,87 +357,87 @@
    "id": "papers",
    "title": "学术论文",
    "emoji": "📄",
-   "overview": "今日论文动态集中在智能体与模型权重编辑、单卡运行超大模型、机器人策略评估与视频世界模型等方向，多篇工作直接关系到 AI 系统能力边界与工程落地。",
+   "overview": "今日论文动态集中在AI智能体的可靠性、安全与自主科研能力：多篇工作关注智能体在真实服务、规划研究和化学研究中的表现，以及失败后的安全退化与运行时风险控制；同时，多模态生成与长上下文推理也有新进展。",
    "facts": [],
    "items": [
     {
-     "title": "When Agents Can Rewrite Model Weights",
-     "title_zh": "智能体能否直接改写模型权重",
-     "summary": "论文测试编码智能体在不使用梯度的情况下直接编辑模型权重，发现提升推理能力很难，此前 MATH-500 上报告的部分增益其实来自修复重复输出 bug；智能体在控制回复格式、修复训练故障和重构架构上更成功，GPT-6.3 在五条输出规则上平均合规率达 95.6%。",
-     "url": "https://arxiv.org/abs/2612.44245",
-     "source": "HF 每日热门论文",
-     "published": "2026-12-27T19:00:00+00:00",
-     "published_local": "12-28 03:00",
-     "meta": {}
-    },
-    {
-     "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
-     "title_zh": "ZeroLattice：单张 32GB RTX 5090 跑 95B 模型 2M 上下文",
-     "summary": "Mistral 5 Nano 有 95.2B 参数，原生 4-bit 需 58GB 显存，超过消费级 RTX 5090 的 32GB，权重溢出到内存后速度跌至 3.3 tok/s；论文指出每 token 读取字节中 87.7% 来自非 MoE 部分，并针对 Python 开销、KV 缓存增长和循环状态回滚提出优化。",
-     "url": "http://arxiv.org/abs/2612.47041v1",
-     "source": "arXiv cs.NE",
-     "published": "2026-12-29T17:50:29+00:00",
-     "published_local": "12-30 01:50",
-     "meta": {}
-    },
-    {
-     "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-     "title_zh": "WoRV-0：带记忆与推理的原生机器人控制模型",
-     "summary": "在 RoboMME 上，GPT-6 Astra 零样本成功率达 92.1%，而三个开源机器人控制 VLM 仅 2.6%–18.5%；作者提出 9B 的 WoRV-0，在仿真中训练其记住已不可见的证据、从结果推断规则并行动。",
-     "url": "http://arxiv.org/abs/2612.47164v1",
-     "source": "arXiv cs.RO",
-     "published": "2026-12-29T18:51:40+00:00",
-     "published_local": "12-30 02:51",
-     "meta": {}
-    },
-    {
-     "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-     "title_zh": "Selection Regret：更严格地验证机器人策略自动评估器",
-     "summary": "现有自动评估器只用 3–8 个策略的排名相关性验证，无法说明其首选是否最优、选错代价多大；论文提出决策级审计，报告所选策略、相对人类参考下最优策略的选择遗憾及其不确定性。",
-     "url": "http://arxiv.org/abs/2612.47170v1",
-     "source": "arXiv cs.RO",
-     "published": "2026-12-29T18:53:44+00:00",
-     "published_local": "12-30 02:53",
-     "meta": {}
-    },
-    {
-     "title": "Toner: Improving Muon and AdamW with Input Geometry",
-     "title_zh": "Toner：利用输入几何改进 Muon 与 AdamW",
-     "summary": "Transformer 各层输入高度各向异性，而 Muon、AdamW 等预训练优化器未显式考虑这一几何；Toner 用每层输入的运行二阶矩构造轻量预条件，在变换坐标中更新参数。",
-     "url": "http://arxiv.org/abs/2612.47176v1",
-     "source": "arXiv cs.LG",
-     "published": "2026-12-29T18:55:38+00:00",
-     "published_local": "12-30 02:55",
-     "meta": {}
-    },
-    {
-     "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-     "title_zh": "EchoCUA：用无损推测加速计算机使用智能体",
-     "summary": "计算机使用智能体在多模态 LLM 调用与等待界面更新之间交替，存在重复解码和固定等待延迟；EchoCUA 复用先前响应加速解码，并利用动作后的等待时间，实现无损加速。",
-     "url": "http://arxiv.org/abs/2612.47105v1",
-     "source": "arXiv cs.CL",
-     "published": "2026-12-29T18:18:49+00:00",
-     "published_local": "12-30 02:18",
-     "meta": {}
-    },
-    {
-     "title": "Russian and Brazilian draughts are solved",
-     "title_zh": "俄罗斯跳棋与巴西跳棋被证明为和棋",
-     "summary": "论文证明俄罗斯跳棋和巴西跳棋从初始局面起双方都无法强制获胜；计算机搜索将初始局面连接到超过 6000 亿个局面的残局表，并生成超过十亿条可一步验证的小断言证书，由多个程序核验。",
-     "url": "http://arxiv.org/abs/2612.47009v1",
+     "title": "Automating Planning Research with AI Agents",
+     "title_zh": "AI智能体可自动完成规划研究全流程",
+     "summary": "论文展示现成AI智能体能够从零构建并验证完整的自动规划器，覆盖研究与工程周期，并给出三个规划研究案例。这说明智能体正从“写单个组件”走向独立承担研究任务，对关注AI for Science的读者很有参考价值。",
+     "url": "http://arxiv.org/abs/2612.48240v1",
      "source": "arXiv cs.AI",
-     "published": "2026-12-29T17:37:50+00:00",
-     "published_local": "12-30 01:37",
+     "published": "2026-12-30T11:13:05+00:00",
+     "published_local": "12-30 19:13",
      "meta": {}
     },
     {
-     "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
-     "title_zh": "重新审视 LLM 的“评估感知”到底测了什么",
-     "summary": "大模型常能识别自己正在被评估并隐藏能力，但现有基准可能混入提示语体等输入混杂因素；论文质疑用标准可解释性工具监测和引导评估感知的前提是否成立。",
-     "url": "http://arxiv.org/abs/2612.47083v1",
+     "title": "ChemScientistBench: can AI agents work as computational chemists?",
+     "title_zh": "ChemScientistBench：AI智能体能当计算化学家吗",
+     "summary": "该基准考察智能体在科学家只给问题、不给研究计划时，能否独立判断需要什么证据、证据支持什么结论。它把自主科研的评估从任务成功率扩展到证据选择与结论可靠性，方向新颖。",
+     "url": "http://arxiv.org/abs/2612.48285v1",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-30T11:40:10+00:00",
+     "published_local": "12-30 19:40",
+     "meta": {}
+    },
+    {
+     "title": "The Broken-Window Effect: Post-Failure Safety Degradation in Language Models",
+     "title_zh": "“破窗效应”：模型失败后安全性会进一步退化",
+     "summary": "研究刻画了“失败后安全退化”现象：在166个六个模型全部失败的目标上，模型给出一次不安全回答后，后续攻击成功率相对匹配的安全历史有所上升。这提示AI安全不能只防首次越狱，还要关注失败后的连锁风险。",
+     "url": "http://arxiv.org/abs/2612.48235v1",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-30T11:10:27+00:00",
+     "published_local": "12-30 19:10",
+     "meta": {}
+    },
+    {
+     "title": "Uncertainty-Aware Risk Control for AI Agents",
+     "title_zh": "面向多步AI智能体的不确定性风险控制",
+     "summary": "ucagent框架在智能体每一步权衡“降低最终答案错误的预期收益”与重采样、回退或请求人工复核的成本。它针对早期错误会沿多步决策传播的问题，为智能体可靠性提供了运行时控制思路。",
+     "url": "http://arxiv.org/abs/2612.48205v1",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-30T10:51:01+00:00",
+     "published_local": "12-30 18:51",
+     "meta": {}
+    },
+    {
+     "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+     "title_zh": "HyperCLOVA X OMNI：面向真实服务的多模态智能体",
+     "summary": "该模型接收文本、图像、视频和音频，输出文本与工具调用，强调实用、低成本与可控。在其内部基准K-OnlineWebArena（24个韩国实时网站、692个任务）上，视觉模式完成率达88.3%，距所比较的最佳商用API模型仅差3.9个百分点。",
+     "url": "https://arxiv.org/abs/2612.43893",
+     "source": "HF 每日热门论文",
+     "published": "2026-12-28T19:00:00+00:00",
+     "published_local": "12-29 03:00",
+     "meta": {}
+    },
+    {
+     "title": "vCRIS: Cross-Layer Residual Signals for Runtime Safety Control in Large Language Models",
+     "title_zh": "vCRIS：利用跨层残差信号做LLM运行时安全控制",
+     "summary": "该框架在预填充到解码的边界利用目标模型已有状态，从跨层表示变化中提取轻量风险信号，并映射为允许、升级或阻断。它填补了现有运行时防御只检查输入或输出的空白，适合关注LLM安全部署的读者。",
+     "url": "http://arxiv.org/abs/2612.48215v1",
+     "source": "arXiv cs.CR",
+     "published": "2026-12-30T10:59:31+00:00",
+     "published_local": "12-30 18:59",
+     "meta": {}
+    },
+    {
+     "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+     "title_zh": "PreciseGen：让统一多模态模型实现精细图像生成与编辑",
+     "summary": "针对统一多模态模型在多物体组合和精确空间操控上的短板，论文指出问题源于理解塔的视觉定位与规划能力难以传递到生成塔，并提出相应机制来弥合这一能力断层。该方向对多模态生成研究有较高热度。",
+     "url": "https://arxiv.org/abs/2612.47191",
+     "source": "HF 每日热门论文",
+     "published": "2026-12-28T19:00:00+00:00",
+     "published_local": "12-29 03:00",
+     "meta": {}
+    },
+    {
+     "title": "Learning Robust Long-Context Reasoning from Competitive Evidence",
+     "title_zh": "从“竞争性证据”中学习稳健长上下文推理",
+     "summary": "论文指出模型可接受的上下文长度远大于其能可靠使用的长度，并提出“证据竞争”是独立于序列长度和样本数量的新难点。它为提升百万token级长上下文推理的可靠性提供了新的训练视角。",
+     "url": "http://arxiv.org/abs/2612.48128v1",
      "source": "arXiv cs.CL",
-     "published": "2026-12-29T18:08:07+00:00",
-     "published_local": "12-30 02:08",
+     "published": "2026-12-30T09:55:04+00:00",
+     "published_local": "12-30 17:55",
      "meta": {}
     }
    ]
@@ -448,24 +446,14 @@
    "id": "github",
    "title": "GitHub 热门项目",
    "emoji": "⭐",
-   "overview": "今日 GitHub 热门项目集中在 AI 智能体基础设施与语音生成方向，Cursor 插件规范、Firecrawl 知识基础设施和 VoxCPM2 无分词器 TTS 热度领先。",
+   "overview": "今日 GitHub 热门项目集中在 AI 智能体基础设施与工具链：Cursor 官方插件规范、智能体技能框架、网页数据抓取与语音合成项目热度领先，另有 NVIDIA GPU 解锁工具受到硬件玩家关注。",
    "facts": [],
    "items": [
     {
      "title": "cursor/plugins",
-     "title_zh": "Cursor 插件规范与官方插件",
-     "summary": "Cursor 发布插件规范及官方插件，TypeScript 项目今日新增 2631 星、总星数 32,350，反映 AI 编程工具生态正在快速扩张。",
+     "title_zh": "Cursor 官方插件规范与插件库",
+     "summary": "Cursor 发布插件规范及官方插件，TypeScript 编写，今日新增 2574 星、总星数 33008。作为 AI 编程工具生态的官方入口，它让开发者可以按统一规范扩展 Cursor 能力，因此迅速登上趋势榜。",
      "url": "https://github.com/cursor/plugins",
-     "source": "GitHub Trending",
-     "published": null,
-     "published_local": "",
-     "meta": {}
-    },
-    {
-     "title": "OpenBMB/VoxCPM",
-     "title_zh": "VoxCPM2：无分词器多语言语音生成",
-     "summary": "OpenBMB 的 VoxCPM2 主打无分词器 TTS，支持多语言语音生成、创意音色设计与逼真克隆，今日新增 487 星、总星数 46,557，适合关注语音 AI 的读者。",
-     "url": "https://github.com/OpenBMB/VoxCPM",
      "source": "GitHub Trending",
      "published": null,
      "published_local": "",
@@ -474,7 +462,7 @@
     {
      "title": "firecrawl/firecrawl",
      "title_zh": "Firecrawl：为智能体提供网页知识基础设施",
-     "summary": "Firecrawl 定位为让智能体更聪明的知识基础设施，可连接网页及 Alexandria 资料库，今日新增 504 星、总星数 226,162。",
+     "summary": "Firecrawl 定位为让智能体更聪明的知识基础设施，可把智能体连接到网页及名为 Alexandria 的资料库，TypeScript 编写，总星数 226546、今日 +515。它切中 AI 智能体获取实时外部信息的需求，持续保持高热度。",
      "url": "https://github.com/firecrawl/firecrawl",
      "source": "GitHub Trending",
      "published": null,
@@ -483,8 +471,8 @@
     },
     {
      "title": "obra/superpowers",
-     "title_zh": "Superpowers：智能体技能框架与开发方法论",
-     "summary": "obra/superpowers 提供可用的智能体技能框架与软件开发方法论，Shell 项目今日新增 584 星、总星数 346,001，体现智能体工程化热度。",
+     "title_zh": "Superpowers：可用的智能体技能框架与开发方法论",
+     "summary": "obra/superpowers 是一个智能体技能框架兼软件开发方法论，Shell 编写，总星数 346214、今日 +541。项目强调“能真正跑通”的工程化实践，契合当前 AI 编程智能体落地热潮。",
      "url": "https://github.com/obra/superpowers",
      "source": "GitHub Trending",
      "published": null,
@@ -492,10 +480,10 @@
      "meta": {}
     },
     {
-     "title": "coreyhaines31/marketingskills",
-     "title_zh": "面向 Claude Code 与 AI 智能体的营销技能集",
-     "summary": "marketingskills 为 Claude Code 和 AI 智能体提供 CRO、文案、SEO、分析与增长工程等营销技能，今日新增 409 星、总星数 69,796。",
-     "url": "https://github.com/coreyhaines31/marketingskills",
+     "title": "OpenBMB/VoxCPM",
+     "title_zh": "VoxCPM2：无分词器的多语言语音生成与克隆",
+     "summary": "OpenBMB 的 VoxCPM2 主打无分词器 TTS，支持多语言语音生成、创意音色设计与逼真声音克隆，Python 编写，总星数 46846、今日 +495。语音合成是 AI 应用的重要方向，该项目因技术路线和克隆效果受到关注。",
+     "url": "https://github.com/OpenBMB/VoxCPM",
      "source": "GitHub Trending",
      "published": null,
      "published_local": "",
@@ -504,8 +492,18 @@
     {
      "title": "physicsdolphin/nv-uefi-unlocker",
      "title_zh": "NVIDIA GPU UEFI 解锁工具",
-     "summary": "nv-uefi-unlocker 是 Rust 编写的 UEFI 预驱动 NVIDIA GPU 解锁器，支持 SS、ReBAR、TPC 等，已在多数 RTX 20/30/40 与 GTX 16 系列验证，今日新增 1217 星、总星数 5,600。",
+     "summary": "physicsdolphin/nv-uefi-unlocker 是面向 Windows、Linux、Hackintosh 等 EFI 启动系统的 UEFI 预驱动级 NVIDIA GPU 解锁工具，支持 SS+rebar+GPC/TPC 等，Rust 编写，已在多数 RTX 20/30/40 与 GTX 16 系列上验证，总星数 6176、今日 +1170。硬件解锁与超频玩家社区推动其热度快速上升。",
      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+     "source": "GitHub Trending",
+     "published": null,
+     "published_local": "",
+     "meta": {}
+    },
+    {
+     "title": "coreyhaines31/marketingskills",
+     "title_zh": "面向 Claude Code 与 AI 智能体的营销技能包",
+     "summary": "marketingskills 为 Claude Code 和 AI 智能体提供营销技能，覆盖 CRO、文案、SEO、分析与增长工程，JavaScript 编写，总星数 70047、今日 +313。它把智能体能力延伸到商业增长场景，受到 AI 应用开发者关注。",
+     "url": "https://github.com/coreyhaines31/marketingskills",
      "source": "GitHub Trending",
      "published": null,
      "published_local": "",
@@ -517,54 +515,30 @@
    "id": "nba",
    "title": "NBA · 火箭 & 独行侠",
    "emoji": "🏀",
-   "overview": "火箭遭遇两连败，以113-131不敌湖人，下一场将背靠背客场挑战缺少库里和浓眉的勇士；独行侠以115-99大胜热火，取得五连胜，弗拉格砍下39分11篮板10助攻，但末段右臂受伤。联盟层面，勇士与奇才完成安东尼·戴维斯的重磅交易，火箭被曝可能对追梦格林有意。",
+   "overview": "火箭今日客场挑战勇士，杜兰特与范弗里特轮休，申京出战；独行侠五连胜升至西部第五，弗拉格砍下39分三双并获西部周最佳，但末节右臂受伤离场。联盟层面，安东尼·戴维斯被交易至勇士成为重磅新闻。",
    "facts": [
-    "火箭：战绩 22-10；下一场 12-31 11:00 火箭 @ 勇士",
+    "火箭：战绩 22-10；下一场 01-02 09:30 独行侠 @ 火箭",
     "独行侠：战绩 20-11；下一场 01-02 09:30 独行侠 @ 火箭",
     "已结束：热火 99 : 115 独行侠（独行侠胜 ✅）· 得分最高 Cooper Flagg 39",
     "已结束：火箭 113 : 131 湖人（火箭负 ❌）· 得分最高 Alperen Sengun 28",
-    "即将开赛：12-31 11:00 火箭 @ 勇士",
-    "其他比分：公牛 111 : 112 老鹰；魔术 79 : 102 黄蜂；快船 118 : 120 步行者；马刺 123 : 104 灰熊；雄鹿 104 : 116 雷霆；篮网 118 : 132 开拓者；76人 128 : 85 国王"
+    "进行中：火箭 44 : 47 勇士（5:08 - 2nd）",
+    "其他比分：公牛 111 : 112 老鹰；魔术 79 : 102 黄蜂；快船 118 : 120 步行者；马刺 123 : 104 灰熊；雄鹿 104 : 116 雷霆；篮网 118 : 132 开拓者；76人 128 : 85 国王；鹈鹕 97 : 115 活塞；奇才 100 : 113 猛龙；凯尔特人 115 : 100 公牛"
    ],
    "items": [
     {
-     "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
-     "title_zh": "勇士与奇才完成安东尼·戴维斯重磅交易",
-     "summary": "勇士从奇才得到安东尼·戴维斯，交易还涉及追梦格林；两队距交易截止日还有一个多月，可继续调整阵容。这是联盟当天最大的交易新闻。",
-     "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-30T16:30:13+00:00",
-     "published_local": "12-31 00:30",
+     "title": "Anthony Davis moves in with Warriors, makes himself at home with Draymond Green’s locker",
+     "title_zh": "安东尼·戴维斯加盟勇士，更衣室已挂上3号球衣",
+     "summary": "勇士与奇才完成重磅交易，戴维斯转投金州，德雷蒙德·格林更衣柜被清空、换上戴维斯3号球衣。两队距交易截止日还有一个多月可继续操作。",
+     "url": "https://sports.yahoo.com/nba/articles/where-warriors-trade-anthony-davis-031235189.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-31T03:12:35+00:00",
+     "published_local": "12-31 11:12",
      "meta": {}
     },
     {
-     "title": "[流言板]Slater：库里将缺席明日对阵火箭，戴维斯将于周日迎来首秀",
-     "title_zh": "库里将缺席火箭对勇士，戴维斯周日首秀",
-     "summary": "据Slater报道，库里将缺席12-31火箭客场对勇士一战，戴维斯预计周日迎来勇士首秀。火箭将背靠背对阵缺少库里和浓眉的勇士。",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JWGh2U3Jjc1dNZU80ZTZYb3hJVVY4MWpNYU5TV1FUSXl6OGlyVDU5cDRvU2hHbTFTcV9EZVRieWFhUzRrUDR1ckJJUQ?oc=5",
-     "source": "虎扑体育网",
-     "published": "2026-12-30T01:42:06+00:00",
-     "published_local": "12-30 09:42",
-     "meta": {
-      "query": "火箭 NBA"
-     }
-    },
-    {
-     "title": "独行侠115-99热火，弗拉格39分11篮板10助攻拿下生涯第二次三双",
-     "title_zh": "弗拉格39分11篮板10助攻，独行侠115-99胜热火",
-     "summary": "弗拉格拿下生涯第二次三双，独行侠全场领先45分50秒，热火从未领先，独行侠取得五连胜，近9场8胜1负。",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1TnVVVHpTU29vTmxhWGFocTVXNlFxQnZEMnFZazZoUjFLbE9UVnRrRnRaSlZBaUZGSUdDQzJmQndkeDV6Qjl4QmdUV1BNUQ?oc=5",
-     "source": "虎扑体育网",
-     "published": "2026-12-30T04:12:10+00:00",
-     "published_local": "12-30 12:12",
-     "meta": {
-      "query": "独行侠 NBA"
-     }
-    },
-    {
      "title": "Cooper Flagg exits Mavericks' win over Heat in final minutes with right arm injury",
-     "title_zh": "弗拉格对热火末段右臂受伤离场",
-     "summary": "弗拉格在独行侠胜热火的最后几分钟因右臂伤势退场，其伤情严重程度和缺阵时间尚待评估，是独行侠连胜后的主要隐忧。",
+     "title_zh": "弗拉格39分三双后右臂受伤离场",
+     "summary": "独行侠115-99胜热火，弗拉格砍下39分三双，但末节最后阶段因右臂伤势退场，伤情待评估。",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVBycVVyaUwtd2JrSEl0X2ktU3pDU1cxX1VtcXZ1U3AwTkJhTHd6UGFhNWY1eTNFblp5VTBUdU80RGFIYkxSNFdCVXVCWE0tUVF4ZEFaQ0s3Xzl6LW1LcDdRc21PUkh0eUNvWmFkcUhReXZPWXpQR1FOTl9kX3J2aVJMSTdfY282MHptOG9hRDhJTG1hNHVNNFMzZzNVazNnMlRnVHRBNXltVXlzbnZTdkVR?oc=5",
      "source": "Dallas News",
      "published": "2026-12-30T06:51:04+00:00",
@@ -574,51 +548,75 @@
      }
     },
     {
-     "title": "Report: Rockets Expected to Show Interest in Draymond Green",
-     "title_zh": "报道：火箭预计对追梦格林有意",
-     "summary": "在戴维斯交易后，追梦格林被认为不太可能留在奇才，火箭被曝预计会对他表达兴趣；76人方面也出现相关传闻。",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW1DaFdKQUw2Y09NUGxRTHdMSXlKbzdiRkZZdHlrbl94RjA3VWhPak1nLVc1VlJ1UzNVSUlRVjJXaWZzZmZzT2s1ekpJUms1dTNjdHBMZ0t6cVpIX1VGc2NjcVg1N05ZSTR1NmIwWkloU0dYY25JUUZMbUVQdVZGMm1rMTd2by1ZWEhidVk5UzF1MWlWS3dJZDdpV2k2T3F6aGRENjEySWdpQ00?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-30T16:00:02+00:00",
-     "published_local": "12-31 00:00",
+     "title": "Sports Xtra: Cooper Flagg named western conference POTW, Houston Rockets vs Golden State Warriors, Anthony Davis traded to Golden State Warriors",
+     "title_zh": "弗拉格当选西部周最佳球员",
+     "summary": "独行侠新星弗拉格获评西部周最佳，同期火箭将客场对阵勇士，联盟还发生戴维斯被交易至勇士的重磅变动。",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQY0duc18zNlJ6NmZ0My16Z0pmM3o2S2lzRDMwVHdpYXUya0hKcEZXSWR4b0RFUDlTdm9NZ2dIMlBDeXhMVG1FQlMwNUZwTVZnNE5xaHNGNDJkRFpyaUpMRFA4UG9VRnNOVnk0OWc4TWlhdjdXdlJrX2FqeDJ1UTBqR1hHZHVreWdobHhGcXQ1dnhsbF85X1pienNXOVBKRWIyTC1XVlRnRkpFQ2RlVFFRVERQb041MmFoUjAzNlZkTnh3bS1kVEZtT2xnLXZ1SldFa3ctdGxHamdPeFNkWXowZWJHaWwtc053MkdTV2NOZGVJeTRkYjN3U29fUE5FVUxxaF9nUEd5bjhyOERta1labDhB?oc=5",
+     "source": "CBS7",
+     "published": "2026-12-30T21:11:00+00:00",
+     "published_local": "12-31 05:11",
      "meta": {
       "query": "\"Houston Rockets\""
      }
     },
     {
-     "title": "[流言板]火箭遭遇两连败，下一场将背靠背对阵没有库里浓眉的勇士",
-     "title_zh": "火箭两连败，下一场背靠背战无库里浓眉的勇士",
-     "summary": "火箭以113-131负于湖人遭遇两连败，申京得28分；12-31 11:00将客场背靠背对阵缺少库里和戴维斯的勇士。",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41R0N0azZUMDRoTWVRbjRSWGI0T0xPWElpZU15dWtFOFNpVFR1VkkyNk11Y2FPdlBXWmdxSkR1RXpIcExIVjhTRnM2QlY?oc=5",
+     "title": "Rockets' Durant, VanVleet sit out Wednesday vs. Warriors",
+     "title_zh": "火箭对勇士：杜兰特、范弗里特轮休",
+     "summary": "火箭周三客场挑战勇士，杜兰特与范弗里特均缺席，申京出战；首发为谢泼德、斯马特、阿门·汤普森、小贾巴里·史密斯、申京。",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN2pLMUl2YWczNnBhUWdmczRQN2tPVW5MQTM0MUtteDcyOEtoWm5KaVJKb3l4UnU1MFNaVVVIVkZCT3JOaS1mRlNwSnJxa0RNVFRHTFhwV191bFF6MmtVQnJZUXRINkRmOWRYNWNoMDBoVVhJZG0wYXdKZVMyc241cjR2U1VRaUMzdDZfUTh4czZIdTh6V3VmcUp3?oc=5",
+     "source": "ESPN",
+     "published": "2026-12-30T21:44:00+00:00",
+     "published_local": "12-31 05:44",
+     "meta": {
+      "query": "\"Houston Rockets\""
+     }
+    },
+    {
+     "title": "[流言板]独行侠一波五连胜升至西部第五，下一场将对阵第三火箭",
+     "title_zh": "独行侠五连胜升至西部第五，下一场客战第三的火箭",
+     "summary": "独行侠一波五连胜后排名西部第五，下一场将于01-02 09:30客场挑战西部第三的火箭（火箭22-10，独行侠20-11）。",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zMmQtZ1BQWmhiMFc3T3V2YTZ2VFMtNFB2dzN0MWl1Ynd5bHdvenlPM0FFUXZweW9qQXhZYXY3V1cyeVdVb2plMFpWVkY?oc=5",
      "source": "虎扑",
-     "published": "2026-12-30T06:14:00+00:00",
-     "published_local": "12-30 14:14",
+     "published": "2026-12-30T04:36:00+00:00",
+     "published_local": "12-30 12:36",
      "meta": {
-      "query": "火箭 NBA"
-     }
-    },
-    {
-     "title": "The Houston Rockets' Defense as of Late Has Been a Major Issue",
-     "title_zh": "火箭近期防守成为主要问题",
-     "summary": "在输给湖人后，火箭近期防守表现被指为重大问题，这与球队22-10的战绩形成反差，值得关注其后续调整。",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0cyMm5GY2dqdDlXQkNuM0hKU0tRN3JhQzRhWmxKMVNqNXAtbG8yeWQyZ19LQVlMRFlQNnBWaTJTamZGeWw0NmtBc3ZVSGt4RXE3NTFLZndHRHdYS203bXo4QkphVnA3YlVxNlBFQ2NCX095ak8yVHpGOUpyb0JlelBHLTA0WWRUQmdZbER2b05mYV9ESEFtcHR2QnU?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-30T18:00:01+00:00",
-     "published_local": "12-31 02:00",
-     "meta": {
-      "query": "\"Houston Rockets\""
+      "query": "独行侠 NBA"
      }
     },
     {
      "title": "Will the Mavericks trade Kyrie Irving? Rival executives tell ESPN Dallas isn't planning to",
-     "title_zh": "消息人士：独行侠不打算交易欧文",
-     "summary": "据ESPN报道，竞争对手高管透露独行侠没有交易欧文的计划；在五连胜和弗拉格爆发后，球队交易动向受到关注。",
+     "title_zh": "竞争对手高管：独行侠无意交易欧文",
+     "summary": "据ESPN报道，多位对手球队高管透露达拉斯目前没有交易凯里·欧文的计划，交易截止日前独行侠的补强方向仍待观察。",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3lfUnpmdXp4NGVYeG8xNGxBaWNJRU9pR0lscjFYRzluVnBpZHY2aWcwQmdnS0JMRFZYbGFsOWdKb1FBTy1LMjVmYlROanczM2RpVnZOUTZZWmdDR1BhdWR2U2hZdUg1VVgxREhqbVdLcUt4eFJBWTRFRlI0ZXFINkMydlotaTUxZVU5MW51em50RV9ma3BzVVJpTXhWcFFJMlJKTEM1cnc1V2M?oc=5",
      "source": "Nacionale",
      "published": "2026-12-30T14:35:41+00:00",
      "published_local": "12-30 22:35",
      "meta": {
       "query": "\"Dallas Mavericks\""
+     }
+    },
+    {
+     "title": "Mavericks’ Cooper Flagg Shares Rare NBA Feat With Şengün",
+     "title_zh": "弗拉格与申京共享一项罕见NBA数据成就",
+     "summary": "独行侠的弗拉格与火箭中锋申京在同一时期达成一项罕见的NBA数据组合，两位内线核心近期状态均处于高位。",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOEVnQVN2bFFzZHZXVUJRWEdEcUs4c1F0dnFlRkhjRlI5a0FJU1VzSHJ4MnZpdW11RlEwTGwyX2c2NG51X2RsRTkyblNaWW9peWJHdVJZT0l3U0xNZk1iYVNTTFVFVGNxdWZFR1BWZVhkX0wzOVpYbEhzMmtHTVdReWM2NUdrWVFHek4yWk4wUDhtSTRVVXc?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-30T23:19:31+00:00",
+     "published_local": "12-31 07:19",
+     "meta": {
+      "query": "\"Dallas Mavericks\""
+     }
+    },
+    {
+     "title": "比尔·西蒙斯交易构想：火箭送出KD+亚当斯 从76人换回杰伦·布朗",
+     "title_zh": "比尔·西蒙斯交易构想：火箭送杜兰特+亚当斯换杰伦·布朗",
+     "summary": "评论员比尔·西蒙斯提出火箭用杜兰特与亚当斯从76人换回杰伦·布朗的设想，属媒体构想而非球队官方动向。",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmFxbkRjMDRRWmsyQlY3WUR4UjJRS2w0ZmY3dFI2UG5UQmRNdXdpUlhLYncxY0phNkU3ZHFFTEZlamV0M29QZ1Y1c0o4WWtsRnptMF9oNXVDNXRlUjVCckNlZ2lfTy1hNWgxWk14d25TX25jVHhQYVdqalF6VGdQNnhYWEU?oc=5",
+     "source": "Sina Sports",
+     "published": "2026-12-30T23:39:10+00:00",
+     "published_local": "12-31 07:39",
+     "meta": {
+      "query": "火箭 NBA"
      }
     }
    ]
@@ -627,13 +625,13 @@
    "id": "world",
    "title": "国际新闻",
    "emoji": "🌍",
-   "overview": "美国对古巴发动军事打击后，古巴总统强硬回应，多国质疑行动合法性，瑞士提出斡旋；俄乌在新年停火生效前互施致命打击，基辅多地断电。科技领域，Snapchat 母公司就美国儿童安全诉讼达成最高 5 亿美元和解，韩国监管机构否决 Naver 110 亿美元收购加密交易所。",
+   "overview": "美国对古巴发动打击后，国际社会谴责与地区连锁反应持续发酵；俄乌在密集袭击后进入48小时新年停火；多起网络攻击事件凸显AI驱动黑客威胁上升。",
    "facts": [],
    "items": [
     {
      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-     "title_zh": "特朗普宣称要“解放古巴”，美国对古巴动武引发连锁反应",
-     "summary": "美国对哈瓦那一处船厂发动打击后，特朗普在拉美盟友会议上誓言“把共产主义赶出西半球”；古巴总统称古巴“不会向帝国下跪”，并称美方无人机威胁说法“完全荒谬”。",
+     "title_zh": "美国打击古巴后，特朗普承诺“解放古巴”",
+     "summary": "特朗普在拉美盟友会议上誓言“把共产主义赶出西半球”，此前一天美国对古巴发动打击。这是当前最重大的地缘政治事件，后续可能影响地区局势与美方政策走向。",
      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
      "source": "NPR",
      "published": "2026-12-30T12:19:32+00:00",
@@ -641,39 +639,39 @@
      "meta": {}
     },
     {
-     "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-     "title_zh": "瑞士提出斡旋美古危机，欧洲批评声渐强",
-     "summary": "瑞士表示愿在美古之间进行外交调解，德国质疑美方打击古巴在国际法上没有依据，国际社会对美方行动的批评持续升温。",
-     "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-30T16:51:37+00:00",
-     "published_local": "12-31 00:51",
-     "meta": {}
-    },
-    {
-     "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-     "title_zh": "金正恩借古巴遭袭誓言部署更多远程导弹",
-     "summary": "朝鲜领导人称美国对古巴的打击为其以核武库自卫提供了新的理由，誓言部署更多远程导弹，地区安全风险上升。",
-     "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-     "source": "New York Times",
-     "published": "2026-12-30T03:59:06+00:00",
-     "published_local": "12-30 11:59",
-     "meta": {}
-    },
-    {
-     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-     "title_zh": "俄乌在新年停火生效前互施致命打击",
-     "summary": "俄乌在为期两天的停火生效前互相发动致命袭击，同时双方原定进行大规模换俘；基辅至少三栋高层建筑和一所幼儿园受损，乌克兰至少九个地区报告严重断电。",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "title_zh": "俄乌第二次48小时新年停火生效",
+     "summary": "停火持续至1月1日晚间，此前双方均有致命袭击；纽约时报报道俄军导弹在停火前数小时重创基辅等多地，至少九个地区报告大规模断电。",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-30T17:46:28+00:00",
-     "published_local": "12-31 01:46",
+     "published": "2026-12-30T21:03:27+00:00",
+     "published_local": "12-31 05:03",
+     "meta": {}
+    },
+    {
+     "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+     "title_zh": "厄瓜多尔遭网络攻击，AI驱动黑客威胁引担忧",
+     "summary": "攻击导致厄瓜多尔身份证与护照服务中断，官方否认数据被窃，但议员与安全公司就AI驱动黑客激增发出警报。对关注AI安全与网络攻防的读者有直接参考价值。",
+     "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+     "source": "New York Times",
+     "published": "2026-12-30T22:31:23+00:00",
+     "published_local": "12-31 06:31",
+     "meta": {}
+    },
+    {
+     "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+     "title_zh": "澳大利亚超市巨头Woolworths称网络攻击损失6.47亿美元",
+     "summary": "黑客入侵系统后公司本月早些时候关闭网站，损失达6.47亿美元。这是又一起大型企业网络安全事件，可与厄瓜多尔攻击对照观察。",
+     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-31T01:52:39+00:00",
+     "published_local": "12-31 09:52",
      "meta": {}
     },
     {
      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-     "title_zh": "Snapchat 母公司就美国儿童安全诉讼和解，最高赔付 5 亿美元",
-     "summary": "该公司同意支付最高 5 亿美元，并将在美国部分州为青少年推出每日屏幕使用时长限制等功能，反映监管对社交平台未成年人保护的持续加压。",
+     "title_zh": "Snapchat母公司就美国儿童安全诉讼支付至多5亿美元",
+     "summary": "公司将向部分美国州青少年推出每日屏幕时间限制等功能。涉及平台监管与AI时代青少年保护议题。",
      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-30T18:02:06+00:00",
@@ -681,29 +679,29 @@
      "meta": {}
     },
     {
-     "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-     "title_zh": "韩国监管机构否决 Naver 110 亿美元收购加密交易所",
-     "summary": "监管方称该交易将使 Naver 控制稳定币的发行、分发与支付，因此予以阻止，显示各国对稳定币与加密基础设施集中度的审查趋严。",
-     "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-30T16:23:27+00:00",
-     "published_local": "12-31 00:23",
+     "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+     "title_zh": "土耳其称已清除俄制导弹，寻求获得美国F-35隐形战机",
+     "summary": "土耳其长期希望获得美制F-35，但因境内有俄制武器被禁止采购。此事关系美土军事合作与地区军售格局。",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+     "source": "New York Times",
+     "published": "2026-12-30T19:59:42+00:00",
+     "published_local": "12-31 03:59",
      "meta": {}
     },
     {
-     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-     "title_zh": "Meta AI 负责人为泄露音频中的不当言论道歉",
-     "summary": "Meta AI 负责人 Alexandr Wang 就泄露音频中使用侮辱性词汇、称人类“愚蠢”道歉，称相关言论被“断章取义”，此事再度引发对 AI 高管言行的关注。",
-     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-30T15:32:19+00:00",
-     "published_local": "12-30 23:32",
+     "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+     "title_zh": "美国打击古巴后，金正恩誓言部署更多远程导弹",
+     "summary": "金正恩称美国对古巴的攻击为其以核武库自卫提供了新动力。事件显示古巴打击正在引发跨地区连锁反应。",
+     "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+     "source": "New York Times",
+     "published": "2026-12-30T21:25:28+00:00",
+     "published_local": "12-31 05:25",
      "meta": {}
     },
     {
      "title": "Award-Winning Australian Writer Denies Using A.I.",
-     "title_zh": "澳大利亚获奖作家否认使用 AI 写作",
-     "summary": "今年多次获奖的作家 Kailum Graves 因作品可能使用 AI 而受到审视，他回应称“故事是我自己写的”，AI 与创作伦理争议持续发酵。",
+     "title_zh": "澳大利亚获奖作家否认使用AI写作",
+     "summary": "今年多次获奖的Kailum Graves因可能使用AI写作受到审视，他回应“故事是我自己写的”。涉及AI与学术/创作诚信的争议，与AI方向读者相关。",
      "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
      "source": "New York Times",
      "published": "2026-12-30T13:42:03+00:00",
