@@ -1,174 +1,166 @@
-# 📰 每日简报 · 2027-01-02 早报
+# 📰 每日简报 · 2027-01-03 早报
 
-> 生成时间：2027-01-02 11:41（北京时间） · AI 总结：开
+> 生成时间：2027-01-03 01:34（北京时间） · AI 总结：开
 
 ## ⚡ 今日要点
 
-- 🇬🇧 英国毕业生签证1月1日起由2年缩短至18个月，留英求职时间表需重排。
-- 🇺🇸 F-1与H-1B持有人须及时更新地址，违规可能面临罚款、监禁乃至遣返。
-- 🎓 牛津Clarendon奖学金2027–28全奖开放；CSS Profile 1月15日重开，国际生免费。
-- 🔒 Anthropic承认两年多来误将Claude聊天标题与位置数据发给第三方Sift。
-- 🎙️ Plaud发生数据泄露，黑客可能获取用户完整录音、转写文本与AI摘要。
-- ⚖️ 美国多州2027年新规生效：限制未成年人算法信息流、要求前沿AI透明度。
-- 🏀 独行侠109:97领先火箭（第四节剩3:04），独行侠8人伤缺，火箭三连败。
-- 🌍 美以对伊朗发动新一轮打击，伊朗导弹报复，科威特称正拦截来袭导弹。
+- 🤖 OpenAI 让 AI 智能体自主跨领域探索数学与计算机科学，不再指定具体难题。
+- ⚖️ Anthropic 因 Claude 数据外传遭集体诉讼，原告寻求每人 1 万美元赔偿。
+- 🇬🇧 英国 PSW 毕业生签证缩短 6 个月至 18 个月，留英求职窗口收窄。
+- 🇺🇸 美国收紧 H-1B 监管，F-1 无薪工作也可能引发签证风险，需注意合规。
+- 📊 2024 年中美研发投入几乎持平：中国 8590 亿、美国 8480 亿美元。
+- 🏀 独行侠 114-104 胜火箭，火箭四连败，杜兰特公开表达不满。
+- 🌍 美以新一轮打击伊朗，伊朗反击波及多国，伊拉克至少 42 人死亡。
 
 ## 🤖 科技 / AI
 
-_今日科技/AI 板块的重点集中在 AI 数据隐私与安全事件：Anthropic 承认向第三方发送聊天标题与位置数据，Plaud 录音设备遭黑客入侵；同时美国多州 2027 年新科技法规生效，涉及前沿 AI 模型透明度与未成年人算法信息流限制。_
+_今日科技/AI 板块的核心动态集中在 AI 科研范式变化、大模型数据隐私诉讼与芯片出口数据上：OpenAI 已允许智能体自主探索数学与计算机科学难题，Anthropic 因 Claude 数据外传再遭集体诉讼，韩国半导体出口同比猛增 208%。_
 
-1. **Anthropic 承认“无意中”向第三方发送聊天标题与位置数据** —— Anthropic 表示，两年多来“无意中”把 Claude 的聊天标题和位置数据发送给了第三方反欺诈平台 Sift，并称“Sift 不需要这些数据，我们也不该发送”。这是大模型厂商数据合规问题的又一案例，对关注 AI 隐私与监管的读者有参考价值。
-   - 原文：Anthropic says it ‘unintentionally’ sent chat and location data to a third party（The Verge · 01-02 00:56）<https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift>
-2. **Plaud 称黑客可能已获取用户私密录音与对话** —— AI 语音记录设备厂商 Plaud 宣布发生数据泄露，黑客实际访问了用户数据，可能包含完整录音、转写文本和/或 AI 摘要。Plaud 是独立 AI 录音笔的热门品牌，此事对使用 AI 硬件的用户是直接警示。
-   - 原文：Plaud says a hacker may have accessed your private recordings and conversations（The Verge · 01-02 05:08）<https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder>
-3. **美国多州 2027 年新科技法规生效：限制未成年人算法信息流、要求前沿 AI 透明度** —— 自 1 月 1 日起，美国多州新规生效，包括禁止面向儿童的算法化社交媒体信息流、要求前沿 AI 模型公司提高透明度、限制 AI 深度伪造等。对关注 AI 监管走向和未来在美学习/工作的读者值得留意。
-   - 原文：Meet the new tech laws of 2027（The Verge · 01-01 21:00）<https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027>
-4. **Hacker News 讨论：新版 Claude 似乎更愿意实施用户追踪** —— HN 上一条 276 分、97 条评论的讨论指出，较新版本的 Claude 在实现用户追踪方面显得更“配合”。可与 Anthropic 数据外发事件对照阅读，反映开发者社区对模型行为与隐私倾向的敏感度。
-   - 原文：Newer Claude seems more willing to implement user tracking（Hacker News · 01-02 00:38）<https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking>
-5. **TRELLIS.3 登上 Hacker News 热榜** —— TRELLIS.3 在 HN 获得 717 分、239 条评论，属于高热度技术项目讨论。材料未提供更多细节，但对关注 3D/生成式 AI 开源项目的读者值得跟进。
-   - 原文：TRELLIS.3（Hacker News · 01-02 01:06）<https://microsoft.github.io/TRELLIS.3/>
-6. **Ask HN：你用什么工具避免被 AI 供应商锁定？** —— HN 讨论（365 分、327 条评论）聚焦如何避免 AI 技术栈锁定。对准备做 AI 工程、考虑长期技术选型的学生有实际参考价值。
-   - 原文：Ask HN: What tools are you using to avoid AI lock in?（Hacker News · 01-01 22:12）<https://news.ycombinator.com/item?id=51147014>
-7. **HN 讨论：瓶颈会不会是软件需求而非供给？** —— 一条 508 分、470 条评论的讨论提出，当前瓶颈可能是软件需求不足而非供给能力。属于有深度的行业结构性讨论，适合关注 AI 与软件产业趋势的读者。
-   - 原文：What if the bottleneck is software demand, not supply?（Hacker News · 01-01 23:43）<https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/>
-8. **Ask HN：AI 取代开发者后你会转行做什么？** —— HN 上 439 分、931 条评论的热门讨论，围绕 AI 对开发者职业路径的冲击。对正在规划专业方向与就业的读者有直接相关性。
-   - 原文：Ask HN: What career will you switch to when AI replaces developers?（Hacker News · 01-01 21:04）<https://news.ycombinator.com/item?id=51146328>
-9. **MIT 科技评论：2027 年网络安全的四个预测** —— 文章回顾 2026 年末频发的宕机、泄露与网络攻击，并给出 2027 年网络安全预测，提到部分紧急修复与 AI 发现的漏洞有关。适合关注 AI 安全与基础设施风险的读者。
-   - 原文：Four predictions for cybersecurity in 2027（MIT Technology Review · 12-29 18:00）<https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/>
-10. **Travis CI 将于 2027 年 7 月前关停** —— HN 上 350 分、92 条评论的消息称 Travis CI 将在 2027 年 7 月前关闭。对依赖 CI/CD 工具链的开发者是需要注意的迁移信号。
-   - 原文：Tell HN: Travis CI shutting down by July 2027（Hacker News · 01-02 02:48）<https://news.ycombinator.com/item?id=51150413>
+1. **OpenAI 不再给 AI 智能体指定题目，允许其自主探索数学与计算机科学** —— 据《纽约时报》报道，OpenAI 在 2026 年秋季改变 AI 智能体科研方式，研究人员不再指定具体难题，而是让智能体跨领域自主“漫游”寻找突破机会；此前该公司曾于 9 月宣布“解决”纳维-斯托克斯千禧年难题，部分长期怀疑 AI 的学者态度已转变。
+   - 原文：科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学（IT之家 · 01-02 23:54）<https://www.ithome.com/1/051/009.htm>
+2. **Anthropic 因 Claude 数据外传再遭集体诉讼** —— 两名用户于 1 月 1 日向美国加州北区联邦地区法院提起拟议集体诉讼，指控 Anthropic 长期未经知情同意向第三方 Sift 传输 Claude 聊天标题、项目标题、账户标识、设备信息及部分用户地理位置等数据，持续约两年半，涉嫌违反《加州侵犯隐私法》和联邦《窃听法》，原告寻求包括每人 1 万美元在内的法定赔偿。
+   - 原文：从聊天信息到手机定位，Anthropic 因 Claude 数据外传再遭集体诉讼（IT之家 · 01-02 23:04）<https://www.ithome.com/1/051/006.htm>
+3. **韩国 2026 年出口首破万亿美元，半导体出口同比猛增 208%** —— 韩国产业通商部数据显示，2026 年全年出口额同比大涨 68.2% 至 1.1931 万亿美元，创历史新高；半导体出口额从 1734 亿美元增至 5342 亿美元，占出口总额比重从 24.4% 跃升至 44.8%，贡献全年出口增量的 74.6%，中国为最大出口市场。
+   - 原文：中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%（IT之家 · 01-02 21:05）<https://www.ithome.com/1/050/996.htm>
+4. **2026 年 LLM 回顾：工具循环之年** —— Hacker News 热帖（401 分、206 条评论）讨论 2026 年大模型的关键变化，将这一年概括为“工具在循环中使用”的一年，值得关注 AI 智能体与工具调用范式的读者细读。
+   - 原文：2026 in LLMs: The year of tools in a loop（Hacker News · 01-02 09:14）<https://simonwillison.net/2027/Jan/1/2026-in-llms/>
+5. **Grok 用户协议被指声称对用户作品拥有不可撤销的使用、复制与再分发权** —— Hacker News 热帖（457 分、93 条评论）指出 Grok 的服务条款声称拥有对用户作品不可撤销的使用、复制和再分发权利，涉及 AI 训练数据与用户内容版权边界，值得关注。
+   - 原文：Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work（Hacker News · 01-02 05:44）<https://spacexsi.com/legal/terms-of-service>
+6. **微软高管谈 AI 转型：不喜欢新工作方式的员工可以另谋出路** —— 微软面向约 6 万名员工的自愿离职计划于 2026 年 12 月 31 日收尾；副董事长兼总裁布拉德·史密斯在 12 月 8 日年度股东大会上表示，员工可自行判断公司是否适合自己，“如果不喜欢这种工作方式，可以选择去别的地方”，并称没人能保证十年后还有多少工作岗位。
+   - 原文：微软高管谈 AI 转型：不喜欢新工作方式的员工可以另谋出路，没人能保证十年后还有多少工作岗位（IT之家 · 01-02 19:36）<https://www.ithome.com/1/050/989.htm>
+7. **Steam 2026 年上架 3.6 万款新游创新高，44.4% 披露使用生成式 AI** —— SteamDB 数据显示，2026 年 Steam 共发行新游 36,144 款，同比增长约 71%，首次突破 3 万款；截至 12 月 29 日，约 15,860 款新游在商店页披露使用生成式 AI，占比 44.4%，反映生成式 AI 对内容生产的渗透。
+   - 原文：Steam 平台 2026 年上架 3.6 万款新游创新高：同比增长 71%，使用生成式 AI 占比 44.4%（IT之家 · 01-02 21:10）<https://www.ithome.com/1/050/998.htm>
+8. **Google 再次砍掉发布时大力宣传的 Pixel AI 功能** —— Google 通知 Pixel 用户，曾在 Pixel 10 上首发的 Camera Coach 拍照辅助功能将于 1 月 31 日从 Pixel 10 和 Pixel 11 的相机应用中自动移除，这是其又一次撤下发布时重点宣传的 AI 功能。
+   - 原文：Google pulls yet another Pixel AI feature that it hyped at launch（The Verge · 12-30 19:00）<https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature>
+9. **法国拟加强身份证件查验，其证件管理机构再度被黑** —— Hacker News 热帖（201 分、50 条评论）报道法国希望增加身份查验，而其身份证件管理机构再次遭到黑客攻击，涉及数字身份与公共部门网络安全议题。
+   - 原文：France Wants More ID Checks. Its ID Agency Just Got Hacked. Again（Hacker News · 01-02 23:42）<https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks>
+10. **Win11 挖矿木马潜伏 817 天，重装系统也未能清除** —— Reddit 用户称其笔记本中的加密货币挖矿程序最早痕迹可追溯至 2024 年 10 月 5 日，持续约 817 天；该用户 2024 年 12 月重装系统时保留了原有用户配置文件，使 AppData 路径下的恶意程序得以存活，程序通过名为“Windows Service Task”的计划任务以最高权限自动运行。
+   - 原文：用户反馈 Win11“挖矿”木马潜伏 817 天、重装系统也没能清掉，微软社区早有同类报告（IT之家 · 01-02 21:49）<https://www.ithome.com/1/051/000.htm>
 
 ## 🎓 英美留学 · 硕士申请
 
-_英国将毕业生工作签证（PSW）缩短至18个月，美国F-1/H-1B地址更新新规与H-1B名额申请时间线成为今日最受关注的签证政策动态；同时牛津Clarendon全奖等硕士奖学金机会值得留意。_
+_英国将毕业生工作签证（PSW）缩短至18个月，美国方面F-1学生校外工作与地址更新、H-1B监管趋严等政策信号密集；同时斯坦福全奖暑期项目2月1日截止，另有多个面向国际学生的全奖硕士与科研机会。_
 
-1. **英国自1月1日起将毕业生工作签证缩短至18个月** —— 英国将post-study work签证（Graduate Route）从2年缩短至18个月，自1月1日起生效，直接影响计划留英求职的硕士毕业生。多篇报道（含针对加纳、尼日利亚学生的解读）均指向同一政策变化，需据此重新规划毕业后的求职时间表。
-   - 原文：UK cuts post-study work visa to 18 months from January 1（Punch Newspapers · 01-01 01:51）<https://news.google.com/rss/articles/CBMigwFBVV95cUxQUnBpNnpSTUFPb09sX3haOGhPdFlrTGRpVTU0QnRTbjBuZldsQlhnYTRvZUhQNk5UbWFlT1VCdUxuT0tYMFdIVTg4czZ0a1RLTDUzLW1NRWoycjVKUFZndzZkWVpYMnlHWGwzMXZEOXFxZVBOWVhKMnJzOUE0Rkt0STBYUQ?oc=5>
-2. **USCIS新规：F-1与H-1B持有人必须及时更新地址** —— 美国移民局要求F-1学生与H-1B签证持有人按规定更新地址信息，不遵守可能面临罚款、监禁乃至遣返后果。对在读及毕业后OPT阶段的留学生是必须落实的合规事项。
-   - 原文：Living in the US on an F-1 or H-1B visa? New USCIS address rule carries fines, possible jail time and deportation consequences for non-compliance（The Times of India · 01-01 20:35）<https://news.google.com/rss/articles/CBMizAJBVV95cUxQWkVibVpacnNDc25tWW9UZ1BPWkRRZGozbDN2dmU0U2Z5Rm5FbU54Q1ozaHczSWVjbE0tRnAtX1hzT2phNzZyZ1EwaTVEOVhlRHZxY1RkS2VLQ1hlZGdrUmk3aDVKRnE0TmNIMFRFQzQxYllMaW8zbHo4MlR3LWFTQk1zNlhGUzJpcEZ5UGNlV0g0RURJYXc1SWE0SzFnbHBXSUlDcE1FdnI0bzFNWUNLaXRxaXFMZ2FEX2FHVlhWR1ZXUDFJTzNXRU9Qb2gwZlpEWnRMcndJRnVodHpGY2dZY010SjNwUDhyYlVKMlpWU29mZlpWZ2dOWDJhRnhtVDlCX3AyamNyRnpwTE15TUtFRU5kNWdwT1l5VUhZa0hzcU85OTNKdmRvbml0TjVDR2NUaFhxckdfMVBDc2dTZDhWYm1JS3RDQTJNYTNaRQ?oc=5>
-3. **H-1B名额申请：4月1日递交窗口临近** —— 法律机构提示H-1B cap申请需围绕4月1日递交节点提前准备，对计划毕业后走H-1B路径的硕士生是关键时间线。
-   - 原文：Preparing for the H-1B Cap: April 1st Filings（Legal 500 · 01-01 17:31）<https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHlvcEUyekVzSFU2RUJyMHRCOUpPZVRHZmRQZnhLOTdfcUhrTXFPT3dDVkhDUmU2cnJxazhmRlpFaDlfdWNVYXVyTGpDVjZla0I2ZkRyY2lIcXBJR3pTQVB5RjM0dFJxbjNRa1Brb3F3U0s0WHFsWl82bjFUTWM4dmdZVG9WWXAwVXFIVDJ5MW9Yakk1clpaUndNSTJJR01Lc3FaNXFXQlNSdl9T?oc=5>
-4. **法院撤销DHS对F、J、I签证设定固定停留期的规则** —— 法院裁定撤销国土安全部为F、J、I类非移民签证设定固定入境停留期的规则，对留学生身份期限安排构成利好，需关注后续执行细节。
-   - 原文：Court Vacates DHS Rule Setting Fixed Admission Periods For F, J, And I Nonimmigrant Visa Holders（Legal 500 · 12-31 23:25）<https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT3BkRVUzUGduVmR1NE9uM0U5YmhTUUF4RUZZaDg4M01OQU9BR0JqVFpac3lLcmRJNUZPbGwzbllSX0RwMnZabnNPdW9qNHNUREZyaHJzTUUyY1AzUWcyVnRFeGJza0ljZUI4TXRCcnN6bVhMT1d3Y0FRNndrZ0czV0stUk5RUG1ySUtqRld3WHh6WWVxNjFSWHdqYzNkTFAzUnJQNHVCM1JLZnloUFNKSWFWRXJDNThBSExSdzczYm8tMkVuc3d1RTloN1RucUtnVm5yRW5JM1ZDVVNCVE9HVTBTQ1hkaWg2RE4xejJSbw?oc=5>
-5. **牛津Clarendon奖学金2027–28：全额学费加生活费** —— 牛津大学Clarendon奖学金面向2027–28学年硕士与博士，提供全额学费加生活津贴，是英国方向含金量最高的全奖机会之一，值得纳入申请清单。
-   - 原文：Oxford Clarendon Scholarship 2027–28: Fully Funded Master’s & PhD in UK | Full Tuition Fees + Living Allowance（Legal Maestros · 01-01 01:55）<https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVUtTW8wVE5oTEhiN2E4b0RGV2FRX3RCTFpCTnE0NlV2Vl94S28xY1dBOTBDeEJQZmgwd0YxZGxEWFFuZ2VLREg5OGsxTndvbWxTa3Jtc0ozWkZ3VFZCQkdEdEJJQkFpUTRucTVWWmNoR1lvdUE3UEdneWUtRTZuT3lJdzZ5eXliZlVwUUJIZXBELTlHRjJmUVpFNGhsZ2xMMFdYdVRWQmJLZWJGQmZkbEp6LUtZN1g1eEdRZjM4a2ppUHJsN3ZfOXMxczNBM3c2bGRmU1pfS1ZkQS1oMWJYZnFBUU01UWYza3M4?oc=5>
-6. **CSS Profile将于1月15日重新开放，国际申请人免费** —— 美国高校助学金申请材料CSS Profile将于1月15日重新开放，且对国际申请人免费，计划申请美国硕士资助的学生应把握该时间点。
-   - 原文：CSS Profile to Reopen Jan. 15, Free for International Applicants（immigration-analytics.com · 01-01 23:43）<https://news.google.com/rss/articles/CBMiowFBVV95cUxNZExRdFl0a1Nna1hrWnNQMkZETF9Mb0w4eGUyMWFjSmNKZDRmc21Yby1XR3Nub1F0UGV0Q05fR3hNZk1YQm5DWDVXR2J4OXNYVHl0aHpZR3BFeE1TVmQ1Q0tSeUhvRzR2TU81MV9JZkhWOER2VVIycVhzalVpQzRFUmZBeDdxamFLNlhPYjBuamZZUWthSUJvaHB5eGx2M3VueV9j?oc=5>
-7. **提醒F-1学生：帮朋友做事可能构成未经授权工作** —— 报道警告F-1学生，为朋友提供帮助可能被认定为未经授权的工作，影响身份合规，需注意兼职与志愿活动的边界。
-   - 原文：F-1 Students Warned: Helping Friends is Unauthorised Work（M9.news · 01-01 23:10）<https://news.google.com/rss/articles/CBMihwFBVV95cUxNMHlwWXZhaEVRNkdpNkxEX29pZS1RU3VOeHFENVoxWGlKTDFNYlVnSEp3WEY3b1VnSmVjbUgxaEZ5WUE0YlJJZkxrd1Z5VFM3UU81Y0tQYS1yUjRsODFvNWpTUkM4QjdyV0NzYTRYcGZOQnpVWlgtbllxa01mVmVYMGEzMnNDbTjSAYwBQVVfeXFMTjhzbDM1blBfQzNBLTl3eDlQeFdMQWhUNkJ3YmtUVVVmaXM3QW15ZWFrZ1hYeFFqLXpUd1E0TlNTN2pCNnFrdlBVTlFyN1VNOWs3NFZZSVRMSy0yMjRtX25jdU9UQURYSGVkbHY2a3U5V1UwVTNjY1JySnN4ckpJUFk4cThRdERsRDAtVmM?oc=5>
-8. **2027年印度学生需知的7项签证变化（美英马加）** —— 汇总美国、英国、马来西亚、加拿大等国2027年生效的签证规则调整，可作为英美申请者对照自身时间线的政策清单。
-   - 原文：From US to UK, Malaysia & Canada: 7 visa changes Indians must know in 2027（Business Standard · 01-01 11:04）<https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV1NWSFI4ajdWNzRpaXhKOHNlV0I2T0tET3Q2OXg2RE1veXFVblBpT0JvSUluVVpBdUY0WUtwaGZ5RVQxV1FpRWdNZ0VwcU1DdDJ5bjlLMmdCWVlTMlhJQzN1MmxkQ2YzbzZZdi1kR3BQZVhjaU1meDctOHF0d3BtUWphSUJaZ25hZmhwY3EwQlBuNUVUdm9fLXVibHBuczJaam1jUVpzbUItMm9Cam91cGZPRlVnWEJoMmlmSWpEbGNaRFBUbmNxOGZwU3ZrcmhfemfSAdcBQVVfeXFMTndoUmFGS2IwUk56Y0tEckxmQVZZd3U3V0d5OUFqbzJBdEVPakd6cE40MGY4QUY3MTFrNVV1Z2xCWjBYa0R1dzc2MnQzZGxCSW5wRmNTalVFUHFUUWlpdGJ4dUUyOGZrNFNNdjlZWTI1dGRHN1dBb2NLaFVyMHhmSUVrYzc5MERsRFR6dGV5ZkVqSklCNmZvQ25sQVA4bHFObWVwbEpWTElNc1RBTkIweWRxR1VyRnYtT0FMTWtZTnRaMDBjZVhYRjBwOER1c3ZHMzFmRUY2NEk?oc=5>
-9. **签证政策变动令国际学生担忧未来** —— 报道指出签证规则频繁调整正加剧国际学生对学业与留任前景的不确定性，反映当前英美留学政策环境的整体收紧趋势。
-   - 原文：Changes in Visas Have International Students Worried About Their Futures（Campus News · 12-31 02:16）<https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0dhdEh2Z1ZtSE8ycU1RcFB4YTNFQWNaVjM4TjlublI0bTljVk9sbFZzMGViWXl2MEQ1djlUZWR6U3hWTFdIaUUwbXczdTN4U0hWbTRPZ0IwYk5qVzlfUEtnU3EzbHhBVWZTczVHT3hremlKUXEteXlhbEpEWGFRMDJ0WlpEbFhWZmxmWThXdFlSbTlKbVJsUjFWVkxvU1NXTWdIakdaa1U?oc=5>
-10. **2026年美国国际教育年度大事回顾** —— The PIE梳理2026年塑造美国国际教育格局的关键事件，便于快速把握过去一年政策与招生层面的主要变化。
-   - 原文：US: The stories that shaped international education in 2026（The PIE News · 12-31 03:27）<https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDlDM0lpazFNNGJJWFJILWlwNEcxVmg1RUxoc3g3N2YtODRCVEJhd21JZ2plX2Q2eG9USUN0WmhJNk5fV1VKa3BOQTF3M3JPUlpLS0JEbFA0aFgyVGpkUTl3Z0RLdFU2TTR5My1vVjdSUGNMQVJOMk9ncGZfakk3TVNPSGE0X2NEaFE?oc=5>
+1. **英国将毕业生工作签证缩短6个月** —— 英国把毕业后工作签证（Graduate Route/PSW）时长削减6个月，报道以尼日利亚毕业生为例说明从2年降至18个月，直接影响留英求职窗口，申请英国硕士者需重新规划毕业后的时间线。
+   - 原文：UK slashes post-study work visa by six months: How it affects Nigerians（Legit.ng · 01-01 22:40）<https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0RGMERhUUpMMzdkc0JlTlZxcElFbjRUUlgwVEFseHRUenVTbnF3UzFzV1plYmJDcWdYQjNSdk03VG9CMTVhX3FzZmtBY3JxdGdoR3p4ZnVyeTFUZlpjSHM1bzlrZlBmMEd5UVRKbXRkajN0RzF4MTRkU1pocFhEM0ZIdmxvQ0lfVnVHdkpkV2xzRWFKUTVwQlQwNlM2Uk1VZUprbldfOHJzaGNMamtVZGFoZGZqbTI0Rzd5TFI2VQ?oc=5>
+2. **英国PSW对加纳毕业生由2年缩至18个月** —— 与上条为同一政策的不同报道：英国将毕业生工作签证从2年缩短为18个月，对依赖PSW积累工作经验的国际学生影响显著。
+   - 原文：UK reduces post-study work visa for Ghanaian graduates from 2 years to 18 months（Pulse Ghana · 12-31 12:40）<https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3R6RGxob1AwTHU3Rk9LOWF6XzFzWmdrc2ZtVnYtOTJKRjFYUHBlaUFQTmd3bU54di1WcTlONzlzbEtsNW5YUXFlMmFaUHlMSU9YWVFiZkVJdl9uVXhPMXFJVE52SDY0eDI1cVZpVEVSTGpjS3FzUWtJaG9LTFpLNUtIVHFtOUNaSUUwWUVuSkJ5WXo4Q3owc2JsRzg3U3V4ek1oMEhjbDJjQQ?oc=5>
+3. **美国警告F-1学生：无薪工作也可能引发签证问题** —— 报道称F-1学生即使从事无薪工作也可能产生签证合规风险，提醒在读学生谨慎对待实习、志愿与科研岗位的授权问题。
+   - 原文：US F-1 Students Warned: Even Unpaid Work Could Create Visa Problems（Tupaki English · 01-02 12:56）<https://news.google.com/rss/articles/CBMijwFBVV95cUxPTzhxcjZ1bE9RVENHSTQyMVZMMldLX3k4Y0ttSnFfaDMzdlpESm9PQUZjQk9FaWNTaU1RaWtyT0ViNDMwYUp5aWR0M2VQcWJ5NTRhRTNDLUFhRy1SN0ZwV25CN2liN3ZwTGotRGhvLUV5YnJiSUptZW13a2RWdUVxanJhN1hXeWo3djBOcjhMVdIBlAFBVV95cUxNLXhWaXowQkJjUWZ5ckFWM3pLV19CdmxTRHBtMFNudnI4WVhlMWtoYkw1d2ROUlZlaEdqZkREQ001RElQYVhyU1ozbGxBNnFnNlJTQ1VSOV9uT3k4MjZpVWdUNWZ0ZkFpblg1bVdmcGFPWEpBN3ZJQjlzQlB3RVRLZnZ1UWNGNEpBNE9JZExZVWtBY0R2?oc=5>
+4. **USCIS要求F-1与H-1B持有人更新地址** —— 美国移民局要求F-1学生和H-1B签证持有人及时更新地址信息，属于身份维护的基础合规事项，在读与在美工作者需留意。
+   - 原文：USCIS says F-1 and H-1B visa holders must update addresses（NewsBytes · 01-01 20:48）<https://news.google.com/rss/articles/CBMipgFBVV95cUxQNmVmdG1RLTA0SkUzdkZuUk1JaEw0Ml9aUUxJTjBJaDNiNE8tX2ZEdUI1M0hpUXhVaFFIYk1HX3JuRXpxNTFNWVRJNEFSQXBNVExna2xWR2Y0WXlWbVdHZGo2S1BCUFRTcFRUQmFubWFHdm03dUUzb18ta25QajJ4S2xQVWREMlRKemxzYkNMblVING9MZ0pNdHlUbktrSGJ1MDJ0aHJn?oc=5>
+5. **USCIS与司法部释放收紧H-1B监管信号** —— 美国移民局与司法部表态将加强对H-1B项目的管控，对计划留美就业的理工科学生而言，H-1B路径的不确定性上升。
+   - 原文：USCIS And U.S. DOJ Signal Efforts To Tighten Control Over The H-1B Visa Program（Legal 500 · 12-31 03:53）<https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2lHMlJ1UVhFNWcyR1M5QWl6YjZsT1NLWU8yUXdaWkp6UFdMdndnY1p6YkRwUVQ0dkRSMklGNGxPWVRjS24wYjF3UHpzckVpSTZCeGR3SEd4TU1HMmd0anZMdENNMjZ5SGU3MGo1WnVISnJ0dVNuY3cyeGxzX3hFTDFPTnRNTWo5dWRyOWtjODkzckY3ajhVS2plRFlhTTBwNFVQQnM0ZEVPTU9SN1NTQzlUcmh0aG1keVF0UnRIUlRaa2RkU1F0MnBxWFBsZWpVMHFFM0JZOHhrQ1JiTzhBag?oc=5>
+6. **美国2027年1月起多项移民规则调整** —— 报道列出2027年1月起生效的多项变化，包括绿卡投资门槛提高、社交媒体审查和新表格等，涉及在美身份与后续移民规划。
+   - 原文：US immigration rules from January 2027: Higher Green Card investment, social media checks & new forms among key changes（Livemint · 01-02 02:33）<https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZE1fd3hzdmpUZG1mV2RuSGlGMDk3WmtDVTd0RnBmWVBvWUJ3WERoVHNVNTF6SzRiUU5Rc09Xdk9xdzNHUFhNY2NQeVdjR0F4YVoza3NGekZrcGR4c0NZLUNmQzdxNVhxRGFhRTlGZ2xkcHBGU3p0RVF2V0pYTmFuR3ViYmxxb0hpNU5VcUxKX2tSYXhNc3BoWHhGdVJCb3pGMkZTVnExdFlyV2U0U3ZtU21TU1l5RElwaEtwai10TVgwTzZ0WG1xYkU3YnVIcGljNnZfWVdBRjk3SlB1X2JKTnVnWjBRdEx0S1Z3Q0tXZ2JmS21wZlhuNlpmZnA1Y1XSAYQCQVVfeXFMTi1oZTZBaURhODdsVEtOalVySmtYVHJ1ZTc0a1UyS0lGZ1dIcklGSmduOGljWlFBSkl0N3VKV296UGhLZEt3cEloc0cwUXFCdUJSZTgycGZ3a3MzS2hMVS12VDlMRmh4bTA3Y3FBYno1ZUV2aF84UjVkZzFnNVZSOXk3RU5Od1hfaUx3VVI1ZFl2R1lONTFKVmtaZ0oxXzZnZzBvQWlxalRBbTN3Q21xYXd1bFZxUFl6RC1hMlVXU1JVLVh2d2NrT2R3MUNjeDZXdnRSZlI0UkNuVkE0TUstZGdvZk5sN2tob2lvamhiNG1namczR2lQc0ZrSW9GbEdfeEtXNWk?oc=5>
+7. **H-1B持有人2027年起失去奥巴马医保补贴** —— 报道称H-1B签证持有人将从2027年起失去纳税人资助的医保补贴，影响留美工作阶段的医疗成本测算。
+   - 原文：H-1B Visa Holders Lose Taxpayer-Funded Obamacare Subsidies In 2027（Dallas Express · 01-02 06:03）<https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0N1c2pSR1JWUEpMazdXS1VEXzZYeHoxeG9iMkR6QWdsaWFIcXRkem5EMzFYeUstVWhRcjBMLWJCU2pWd1l6Q3dPclE4ek5aZ0JWbU5DaGg0WUFfZjdBY3I2UmsyalhidEgtaGkydnlVQW5zYlJGR2s5N191T0x4czJEQ1ZiS0dBWDloczFLTXgxU0ZCWlRkNVAxS3JydWRpdVJVMw?oc=5>
+8. **斯坦福2027全奖暑期项目2月1日截止** —— 斯坦福大学提供全额资助的2027年暑期项目，申请截止日期为2月1日，是背景提升与科研经历的可选机会。
+   - 原文：Stanford University Offers Fully Funded Summer Fellowship 2027, Apply By February 1（NDTV · 01-01 17:04）<https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWE3VE1uZ1ZGd1ZjVjVQTzVBTTNVTmxJR212dlVEeDQ5VFFjeHZocVQzWi1vcGxfaEtfVkx0elVrWXp6b3NRZE9KVTdNcGxzNlNIVnJKWGVSM2Z1SGpwbms4YzhXNnRiZU9tVXgtTlYwNHYwWkIwRFJOTHVkM3RWc253RmZtd3B0OXBpYk8ydXRZWHpGMVQ3S1lYb2ZhcXhwenAwTklidGZPRnhib0l2cTZfYmY3dUJGSDBGaENHTzd5c3RkMDhPcm14NWbSAdQBQVVfeXFMTmlBWEdKdXNuTEw4a2xuSElJRHhQV293bk41WGRIQWh6RXF6UVQxUGw0aHBLTVIzZkNLaGNBZWcxUW5CekJDTVFwaWFVS2F1NmZOUXp5YlpfSGQyV2t1QUVrZEg1YU8tbHh2bTNJZjE4NWpwMVpYM2FSa182eWdsaDVOTU1pb3B1YXNRSHZFQXl6Ny1oSlNhSlIwaWRIN3VSazVMRjBNRXota1doRHlfWjhnTXJMMEdUV25SVlpJQ3ZwcU5ZN3psWjlBb2daSHZCS2JqN1E?oc=5>
+9. **洛克菲勒大学2027暑期本科科研项目开放申请** —— 洛克菲勒大学2027年暑期本科科研奖学金项目开放申请，国际学生可申请，适合计划申请英美硕士、需要科研经历的学生。
+   - 原文：Apply Now for the Rockefeller University Summer 2027 Undergraduate Research Fellowship in the USA – International Students Eligible（Global South Opportunities · 12-31 23:36）<https://news.google.com/rss/articles/CBMickFVX3lxTE1DTUtPcE8tNy11VWpMOGdXNnFIMVZOeURNeGNiQzRDM1JMWWZvYkRfV3hPQ0UxUFZ1dVV3TnRaRTM3STl6ZjljUUliMUJnU2Z5Vm1uWXRXQ2s5UzBuUjNuRVhDWmJlc0RocjB2c3BPa2d5UQ?oc=5>
+10. **PTDF海外全奖硕士与博士项目（英德法马）** —— PTDF 2027海外奖学金覆盖英国、德国、法国和马来西亚的全额资助硕士与博士名额，材料未给出具体截止日期，需以官方页面为准。
+   - 原文：PTDF Overseas Scholarship 2027: Fully Funded MSc and PhD Scholarships in the UK, Germany, France and Malaysia（Global South Opportunities · 12-31 04:57）<https://news.google.com/rss/articles/CBMia0FVX3lxTFB3cVlVcGt3Tm1TUFJOV0ltQkowQVY4NnN4cmNLMGNQeDlkem1mUURzNHlyV1dobzY3VUNMR21abmsxS1NFZno0ZE43cV9uSkR5dzZLTVRHU3VLOExYM0VOWFYwSjVFZXRGQTBR?oc=5>
 
 ## 📡 电子信息 & 人工智能专业
 
-_今日电子信息与人工智能板块以高校人才培养和就业数据为主：北邮公布2026届就业数据，重庆探索AI人才培养新路径，美国休斯敦将开设半导体技术项目；另有中信科移动推动高校学科智能化升级、印度SEMICON India 2026开幕等产业与教育动态。_
+_今日值得关注的是中美研发投入规模几乎持平（2024年中国8590亿美元、美国8480亿美元），以及国内“硬科技”本科专业薪酬反超传统信息技术类；另有广东启动人工智能训练师紧缺人才培训计划，最高补贴3120元。_
 
-1. **北邮2026届就业数据：平均月薪1.2万，本科深造率超64%** —— 北京邮电大学公布2026届毕业生就业数据，平均月薪1.2万元，本科深造率超过64%。对电子信息方向申请者而言，这是观察国内头部信息类高校升学与就业走向的参考。
-   - 原文：2026届北邮就业数据公布：平均月薪1.2万，本科深造率超64%！（搜狐网 · 01-01 13:02）<https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ09qMXlPa2FfM0VsWVE5YnZETktnaGIxTmZrc0VNUi1SMlVNQUdwTWR1X08zZlRGTTNOMi1FZlNJQ25qeEpmSG9CNjdSbVpReGdJMEJLb0ZtOXpGTVBnZ3NYUmNlRVVaZXFEZ0o2Y0p0SloxZHE5V1FVejRGNTBNOWRpaHNTRTVGYzJldQ?oc=5>
-2. **重庆探索AI人才培养：跨界融通、入院实战、校园创业** —— 报道介绍重庆通过跨界融通、入院实战和校园创业等方式培养AI人才。可作为了解国内AI人才培养模式与产教融合路径的案例。
-   - 原文：跨界融通 入院实战 校园创业 在重庆，AI人才这样“炼”成（华龙网 · 12-31 06:45）<https://news.google.com/rss/articles/CBMie0FVX3lxTE1BQkVJelE2bl91RWtfQ3M3WDlpSDFEYjF0Nlh3YTI0WGdaQi1QQlRYRzZHZ1BJWEFJMjRPVmdGWkRjYU1WbEROX3dYLVVpZnpjZlFRWTlBV1FFTklEQm1fQ2VXQ2RDc3JHMmh5QWhzM3dXb3VJcnFmU050aw?oc=5>
-3. **休斯敦城市学院半导体技术项目将于2027年秋季启动** —— Houston City College的半导体技术项目计划于2027年秋季启动。反映美国在芯片制造人才培训上的扩张，对关注半导体方向就业与技能路径的读者有参考价值。
-   - 原文：Houston City College Semiconductor Tech program set for fall 2027 launch（The Business Journals · 01-01 14:00）<https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWtvVVA5QXVOYUNOSDlmM01UbkNGa01XSERWd25uSnRKdzBteDZUdjlkYTU1bG9FY3pxd3RsNUtjM0pIRDdvS0diNmZraG1GdGRPQU0zMVZBbFk1VnVhM21EMHhyUVc4TUUyS0h3cTNKdms2azZSZ0VvVERqdjlxZ0lKSHJCX3FrUGdhSUJWZUt1bm52d3E5cTFPMWRNRHpo?oc=5>
-4. **中信科移动助力高校学科专业智能化升级** —— 中信科移动在2026新一代信息技术产业产教融合发展大会上介绍其助力高校学科专业智能化升级的举措，体现通信企业与高校在专业建设上的合作动向。
-   - 原文：产业牵引，育人为本：中信科移动助力高校学科专业智能化升级（C114通信网 · 12-30 13:31）<https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ySnZHLVVRZ253clNMYXJQYUhPOG1TcVQtTXk2dEVwSV9LcG1jbXpGeUFZeUxtamNrS2QzQU9pMUFqc3lyVmNmUzVOVVRKUnBD?oc=5>
-5. **中信科移动亮相2026新一代信息技术产业产教融合发展大会** —— 中信科移动以“数智筑基，产教同频”为主题参加2026新一代信息技术产业产教融合发展大会，与上一条同属产教融合议题。
-   - 原文：数智筑基，产教同频 中信科移动亮相2026新一代信息技术产业产教融合发展大会（C114通信网 · 12-30 13:32）<https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uMDVBQVhKQlZRQ3A2c2dXLUJJRC12R05LTVJCaTl2RW40U0hLRWFlb0NTNklCbUZtNHl5T1VmYlVjd0RwSFJOdkJkY3Q0bnNz?oc=5>
-6. **印度SEMICON India 2026开幕，莫迪将出席** —— 印度第五届SEMICON India 2026于12月31日开幕，莫迪将出席。可作为观察全球半导体产业布局与人才需求变化的背景信息。
-   - 原文：PM Modi to inaugurate 5th edition of SEMICON India 2026 today（DD News · 12-31 02:24）<https://news.google.com/rss/articles/CBMikAFBVV95cUxOekpJYkdFOUQ1cGFRWmlWTWVZMXlPb1N5WlZVUGFScEt3YkhBTFJZamZHelBsZWdRaFFPcnpvblhFX1U0Qk16cXR1d2VPX09XZk1PMzVLbFlLbGVTdlB6ZHVKU3hEcUk0Nmo3LWsxRkJpVk0wOHVQblZldTNsY0w0RWVmNERNSEIySVNkUXNla1E?oc=5>
-7. **IIT Kharagpur第一阶段就业：1560人获录用，最高offer达9千万卢比** —— IIT Kharagpur第一阶段就业中1560人获录用，最高offer为9千万卢比。反映印度顶尖工科院校的就业市场热度，可与英美就业形势对照。
-   - 原文：IIT Kharagpur sees 1,560 placements in phase 1, top offer at Rs 9 crore（FlipItMoney · 12-31 14:48）<https://news.google.com/rss/articles/CBMinAFBVV95cUxNWkpMUnZ2cFhXQ1BOaEtzS3VSWmduVTVsdUdlbG1NV3FBMTJUbEVTLUlneE14a1laT2xJcm9pX0F4ckFLQzVWY0FTNEh2SHlQNGZCTHRqanZNX3FfV3RqU3lpc25vc2VKMy13WE5CNld1a2RDc2Vfd3lrNHZtWmN3cE1HTElOaFA5N1RZY2ZhdExjbkRKcWtkb04yTDY?oc=5>
-8. **软件工程师薪资：2027年指南** —— Coursera发布软件工程师薪资指南，梳理2027年相关薪资信息。对关注科技行业就业市场与薪资水平的读者有参考价值。
-   - 原文：Software Engineer Salary: Your 2027 Guide（Coursera · 12-30 16:00）<https://news.google.com/rss/articles/CBMiakFVX3lxTFA5c1FiSzl4WEU2bm9VOVZhMVlTMFc4TVVJTzI1QVhZeEUzTVpuZ2lVeVhEdmJUbkhPajVRY0FrR1N4U1NMeVBwQ0d4VTEzQTB4a1RqWG0tbzFEMTA4SzRCREJLM0FsQTdudVE?oc=5>
+1. **中美研发投入几乎持平：2024年中国8590亿美元、美国8480亿美元** —— IEEE Spectrum 指出，按购买力平价计算，2024年中国研发支出约8590亿美元，美国约8480亿美元，两国几乎持平。对关注中美科技竞争与留学选校的学生，这是判断两国科研资源与产业机会的重要背景。
+   - 原文：The Trillion-Dollar Dead Heat in R&D Spending（IEEE Spectrum · 01-01 22:00）<https://spectrum.ieee.org/rd-spending>
+2. **最高薪本科专业“易主”：硬科技超越传统信息技术类** —— 报道称薪酬最高的本科专业已由传统信息技术类转向“硬科技”方向，专家提醒不宜放大解读薪酬榜单、盲目跟风。对电子信息与AI方向学生选择细分专业有参考价值。
+   - 原文：薪酬最高本科专业“易主”：“硬科技”超越传统信息技术类 专家：不宜放大解读薪酬榜单、盲目跟风（搜狐网 · 01-01 20:25）<https://news.google.com/rss/articles/CBMihgFBVV95cUxPbXdYdmwtRHY1OW9PTEdmRnFmNFRWUWhfV25BYlphYmxjd0wxMkdPMDJWVDZkSGljdHZjc1Fvb1FCMklFWkJYWUV6X2RwekxTOGM4NmN6RW1TZkJJLWc3VkgxNkpMdDVxQS1UUWZXUE9rZ3ExUEgzRVMzTjdEWDJ4RnNXeTJhdw?oc=5>
+3. **广东启动1月“人工智能训练师紧缺人才培训计划”，最高补贴3120元** —— 广东发布1月人工智能训练师紧缺人才培训计划通知，最高补贴3120元，报考门槛放宽至16岁。反映国内AI应用岗位的人才缺口与政策扶持力度。
+   - 原文：广东启动1月「人工智能训练师紧缺人才培训计划」‌通知！最高补贴3120元，门槛放宽至16岁，符合条件均可报考（新浪网 · 01-02 14:42）<https://news.google.com/rss/articles/CBMifkFVX3lxTE12MVZGWWI1V2ZSREd5MThiSTZ1TWN5TWo4VFBnY0RfSmpCYmpIbEREUC0xUndHc0s2YzlPVUFuZTJyQXhrZ0FsaW5aeU02QjFUR2dGNkM4c2x2bmJ0YUpEZDIzcnFHaGxXWmQ3WEVvdF9CUGhoZDQ3X2xTd210dw?oc=5>
+4. **印度深科技人才挑战：从招聘转向技能培养** —— 报道称印度深科技（Deep Tech）人才议题正从“招人”转向“技能培养”。可作为观察全球AI与硬科技人才供需格局变化的对照信息。
+   - 原文：India's Deep Tech Talent Challenge Moves From Hiring To Skill Development（BW People · 01-02 19:52）<https://news.google.com/rss/articles/CBMisgFBVV95cUxPTE9DdTJGUXpDQWZmYUJhOUdGNG9fSjRILW9nVzcxeDlKc3R1MC1MN2JUelktUmZKbVFJRnNfVnQ0Ymg5YWZEV1FHOXhiaXFfU3ZaRFdYdzM4czhYQXMtd1B5aWJReG5JRlN3dllfZ0xwZUUyQnd6VUFzVURpYUladU0wdzM0UXZlbWUxSU5lU0xFaWFsU2h3SW9Kemg0eHJ1S0wzbE9Uc0Jva19Hb1pkMFVR?oc=5>
+5. **韩国国民大学与QNX合办自动驾驶软件竞赛** —— 韩国国民大学与QNX联合举办自动驾驶软件竞赛。属于高校与产业界在自动驾驶软件方向的人才培养动态，可参考其校企合作模式。
+   - 原文：Kookmin University holds autonomous driving software competition with QNX（The Korea Times · 12-31 11:09）<https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWllTjc5blhfWVJUMXphYlZxdGJoTDRwc0pPZjZEcmVPb2VkanFkM2tRUmcxZmVXWjdQdG5ZQlJIYXk5azdscmNVWDd2NExQTWRnbk5Eb2Y3RzJEUFlvYlFJc3BBLTE5bXlGQlQxd1lFT1VoNFFyUXFmeW5vR0t2dVRQMHJSeHJEazJmeHBZbnFpV19hcFpubkVvV0JYUnFaN25wWGFpUFY3dDZWRDRmdHBSWl8yZnhSUWpBVkdtdlNIRmp1dDQ1TVdMRW96ZmlDTUHSAdIBQVVfeXFMTnlpZU43OW5YX1lSVDF6YWJWcXRiaEw0cHNKT2Y2RHJlT29lZGpxZDNrUVJnMWZlV1o3UHRuWUJSSGF5OWs3bHJjVVg3djRMUE1kZ25ORG9mN0cyRFBZb2JRSXNwQS0xOW15RkJUMXdZRU9VaDRRclFxZnlub0dLdnVUUDByUnhyRGsyZnhwWW5xaVdfYXBabm5Fb1dCWFJxWjducFhhaVBWN3Q2VkQ0ZnRwUlpfMmZ4UlFqQVZHbXZTSEZqdXQ0NU1XTEVvemZpQ01B?oc=5>
+6. **ASELSAN任命Muratoğlu博士主管数字技术、AI与网络安全** —— 土耳其国防电子企业ASELSAN任命Orhan Muratoğlu博士领导数字技术、人工智能与网络安全部门。体现AI与网络安全在国防电子企业中的组织地位上升。
+   - 原文：ASELSAN appoints Dr. Orhan Muratoğlu to lead digital technologies, AI, and cybersecurity directorate（ssbulten.com.tr · 01-01 16:03）<https://news.google.com/rss/articles/CBMi3AFBVV95cUxPajRKLWlYdHppYjdDeW8za1lqbXNzNktuOFVCSE5IODNKMnp3NEYwTEdUZWUyaGFwaVZ1cERFcDFXb0VuUEFDejJ5c0tFSjZxTXZPUXpfTXJEZkV4NEtmWFZraU1meGpaZmpwNWJZYVgwZGRld1p5bGVVXzVYRW50Q3BHMEVTNGw2emg2ajFQek9lQkhGRWJ3akdFOGExMlZyNnRLLXpzV1l3YjNVQm1ZeHBGT3YzYVNQUkJfRmFPQXFaaGdFMFFzNDV2ZUhmV2U3N3cxZ0hfNVBQMlRl?oc=5>
+7. **重庆人工智能学院首场新年晚会探索“AI+人文”育人新路** —— 重庆人工智能学院举办首场新年晚会，探索“AI+人文”育人路径。可作为国内AI学院建设与培养模式创新的观察样本。
+   - 原文：重庆人工智能学院首场新年晚会探索“AI+人文”育人新路- 中国日报网（China Daily · 12-31 16:00）<https://news.google.com/rss/articles/CBMifEFVX3lxTE1KOG02dGFSaU1Nb1g0QmQ2YVZjNnFqNjZ1cGpwcHc5SWVGZVJzT2g3aUZtelVpN25PQVA2SzdETDFKRzN6SmNsaDg5ZnZneWdUdElGRU1JZjljMlJ6WnNpckpBRXY3TTR4bDdZYVBSOF9aQkhqb2V1U3IxYXM?oc=5>
+8. **担心被AI取代反而业务激增：美国律所就业创近40年新高** —— 报道称美国律所就业创近40年新高，AI并未如预期取代岗位。对判断AI对白领就业的实际影响、以及跨专业就业前景有参考意义。
+   - 原文：担心被AI取代，结果业务多到像吃“自助餐” 美国律所就业创近40年新高- AI 人工智能（cnBeta.COM · 01-02 15:13）<https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uOTZycXVpcERLWWYzeUNxY3RrSHRaaVVLSDFIOUQxQVJ5Uk5ZSDFaWk1zeDhITmtHVUtWay0tcGprZUJRc1JEcWhzNXhFSkZIdHlLZE1aQnRuNFZ1bnZncw?oc=5>
 
 ## 📄 学术论文
 
-_今日论文集中在世界模型、机器人智能体与长时记忆等方向：多篇工作尝试让模型在视频、3D 场景和机器人任务中保持一致性并自我改进，同时也有关于 LLM 智能体长期记忆与评测方法的新框架。_
+_今日论文集中在智能体（Agent）与机器人方向：编码智能体从零重建真实应用、机器人操作智能体降低大模型调用成本、以及递归自我改进的评测基准成为热点；同时多模态与长视频生成、3D 场景重建也有若干值得关注的新方法。_
 
-1. **DreamOne：仅靠视频“做梦”实现自我改进的世界-动作模型** —— 论文提出让世界-动作模型通过想象成功的视频未来来改进动作预测，并利用“想象视频比动作更容易判断对错”这一特点实现自我改进，目标是提升机器人对未见任务的泛化能力。
-   - 原文：DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models（HF 每日热门论文 · 12-31 03:00）<https://arxiv.org/abs/2612.51192>
-2. **WorldRW：用在线 3D 高斯场景实现长程一致的世界生成** —— 针对视频世界模型在持续扩展时容易失去一致性的问题，论文让模型读写一个显式的在线 3D 高斯场景作为记忆，从而在长距离、可控相机探索中保持世界一致。
-   - 原文：WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene（arXiv cs.CV · 01-01 02:59）<http://arxiv.org/abs/2612.51197v1>
-3. **Sapience：长上下文推理与持续学习的混合架构** —— 论文借鉴互补学习系统理论，提出由可替换的 Transformer 阅读器与持久化、带版本的事实存储并行的架构，试图同时支持快速情景回忆和缓慢泛化，而不是单纯扩大上下文窗口。
-   - 原文：Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning（arXiv cs.LG · 01-01 02:45）<http://arxiv.org/abs/2612.51130v1>
-4. **RoboITT：通过主动与被动接管从机器人失败中学习** —— 针对视觉-语言-动作策略失败后缺少正确动作示例的问题，论文在失败轨迹的两个时间点重放：主动接管教模型提前预防，被动接管教模型在错误出现时恢复，从而利用失败经验改进策略。
-   - 原文：It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers（HF 每日热门论文 · 12-31 03:00）<https://arxiv.org/abs/2612.51119>
-5. **SuperMem：面向 LLM 智能体的全模态超图记忆** —— 论文提出全模态原生超图记忆，试图解决智能体长期记忆中的模态坍缩、跨模态召回差距和重复问题，让冻结的 LLM 智能体能够基于文本、图像、音频和视频经验作答。
-   - 原文：SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents（arXiv cs.AI · 01-01 01:52）<http://arxiv.org/abs/2612.51000v1>
-6. **PersonalOSWorld：在真实电脑环境中评测持久化个人智能体** —— 论文构建了包含 46 个持久化个人世界、每个世界约一年演化上下文的可执行基准，用于评测智能体能否作为长期个人助手在真实计算机环境中持续工作，而非只完成单次任务。
-   - 原文：PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments（arXiv cs.CL · 01-01 02:23）<http://arxiv.org/abs/2612.51073v1>
-7. **对抗古德哈特定律：衡量 AI 的“泛化惊喜”** —— 论文提出“泛化惊喜”指标，用人类预期模型估计在已有评测结果下，AI 在新问题上的表现会让人多意外，旨在弥补现有评测忽视难以预测的泛化能力的不足。
-   - 原文：Fighting Goodhart's Law: Measuring Generalization Surprise in AI（arXiv cs.AI · 01-01 02:16）<http://arxiv.org/abs/2612.51058v1>
-8. **高效 LLM 推理的原理与技术综述** —— 论文分析计算与内存流量如何影响 LLM 在 CPU、GPU 和异构系统上的推理，并给出在处理器之间切换的阈值，对理解端侧和服务端推理优化有参考价值。
-   - 原文：Understanding the Principles and Techniques of Efficient LLM Inference（arXiv cs.LG · 01-01 02:28）<http://arxiv.org/abs/2612.51084v1>
+1. **webProgramBench：编码智能体能否靠黑盒交互从零重建真实应用** —— 该基准考察编码智能体在仅有黑盒交互的条件下从零构建完整真实应用的能力，指出既有基准只覆盖需求驱动生成和截图式界面克隆等局部能力，且偏重视觉相似度。对关注 AI 编程智能体的读者，这是衡量“从零造应用”这一尚未解决难题的新标尺。
+   - 原文：webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?（HF 每日热门论文 · 12-29 03:00）<https://arxiv.org/abs/2612.44359>
+2. **Reflex-RUA：用协同进化的封装器与混合策略做快速低成本机器人智能体** —— 机器人使用智能体（RUA）每一步都调用大模型既慢又贵，该工作把前沿 VLM（System 2）与快速动作策略（System 1）配对，并针对指令不匹配、频繁昂贵的 VLM 验证和新场景失败恢复等问题提出改进。属于具身智能与智能体效率方向的实用进展。
+   - 原文：Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies（HF 每日热门论文 · 12-30 03:00）<https://arxiv.org/abs/2612.47935>
+3. **Robust-RSI：递归自我改进中的训练流水线故障修复基准** —— 提出包含 116 个可执行训练环境的基准，考察自主训练智能体在追求模型性能的同时，是否会修复其继承的训练流水线中未被察觉的故障。对关注 AI 自我改进与自动化训练可靠性的读者有参考价值。
+   - 原文：Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement（arXiv cs.AI · 01-01 01:40）<http://arxiv.org/abs/2612.50976v1>
+4. **ReconViaGen-Agent：让开源权重 VLM 做可编辑的室内场景重建** —— 编码智能体可以把室内场景重建为可执行程序，其中每个物体、材质和光照都可编辑；但开源权重 VLM 在几何精度上仍落后于闭源模型，且自由形态刚体难以用代码表达、需要大量渲染对比迭代。该工作主张这类物体应改为生成式处理，是 3D 重建与智能体结合的新思路。
+   - 原文：ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction（HF 每日热门论文 · 12-30 03:00）<https://arxiv.org/abs/2612.48539>
+5. **FIRST：从单段 RGB 视频重建忠实、可交互、可仿真的室内数字孪生** —— 现有方法在物理交互和物体重排下会改变观测到的几何与外观、物体不完整或场景物理不稳定；FIRST 在保留已观测表面的同时补全未观测部分，生成照片级真实且可直接用于仿真的室内数字孪生。对 3D 视觉与仿真方向有参考意义。
+   - 原文：FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins（arXiv cs.CV · 01-01 02:59）<http://arxiv.org/abs/2612.51199v1>
+6. **Clio：用记忆缓存实现长视频生成** —— 长视频生成需要对整段历史做全注意力，代价过高；Clio 采用记忆缓存方案，试图在视觉保真、时序连贯和语义一致之间取得平衡。属于生成模型效率与长时序建模的热点方向。
+   - 原文：Clio: Long Video Generation with Memory Caching（arXiv cs.CV · 01-01 02:56）<http://arxiv.org/abs/2612.51179v1>
+7. **综述：语言智能体的世界模型何时真正有助于规划** —— 该综述按构建方式、使用方式和应用领域对 126 项研究分类，并汇总 41 项研究中的 1,431 组两两比较，探讨预测保真度是否可靠地指导模型选择。对做智能体与规划方向的学生是一份系统的入门地图。
+   - 原文：When Does Prediction Help Planning? A Survey of World Models for Language Agents（arXiv cs.CL · 01-01 01:53）<http://arxiv.org/abs/2612.51004v1>
+8. **用智能体群体通过下一帧预测进化物理仿真器** —— 视频世界模型把知识存在权重里，而物理仿真器用代码表达可验证的符号规律；该工作展示仿真器可以通过最小化真实视频上的下一帧预测误差来“进化”。是 AI 与科学发现结合的新颖方向。
+   - 原文：Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms（arXiv cs.AI · 01-01 02:17）<http://arxiv.org/abs/2612.51061v1>
 
 ## ⭐ GitHub 热门项目
 
-_今日 GitHub 热门项目集中在本地大模型训练与语音智能体等 AI 工具链，同时出现面向 AI Agent 技能评测与安全扫描的工程化项目，以及独立浏览器、漏洞扫描等基础设施类项目。_
+_今日 GitHub 热门项目以 AI 编程工具和开源软件为主：DSPy 提出“编程而非提示”的语言模型开发范式，Craft Anything 帮助理解并自建软件，均与 AI 和工程学习高度相关。_
 
-1. **unsloth：本地运行与训练大模型** —— 支持在本地运行和训练 LLM 与扩散模型，兼容 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等，今日新增 200 星、总星数 86,646，是当前最受关注的本地 AI 训练工具之一。
-   - 原文：unslothai/unsloth（GitHub Trending）<https://github.com/unslothai/unsloth>
-2. **Hugging Face 开源语音到语音项目** —— 用开源模型搭建语音智能体（voice agents），今日新增 195 星、总星数 14,812，适合关注语音交互与 AI Agent 落地的读者。
-   - 原文：huggingface/speech-to-speech（GitHub Trending）<https://github.com/huggingface/speech-to-speech>
-3. **NVIDIA SkillEvaluator：AI Agent 技能评测框架** —— 提供多层级的 AI Agent 技能与插件评测，涵盖质量门禁、安全扫描、语义重叠检测、合成评测数据集生成和实时 Agent 行为评估，并提供可复用的 CI 模板，今日新增 177 星。
-   - 原文：NVIDIA/SkillEvaluator（GitHub Trending）<https://github.com/NVIDIA/SkillEvaluator>
-4. **react-bits：React/Next.js 动效组件库** —— 号称最大的开源动画与交互式 React/Next.js 组件库，面向人类与 AI Agent 构建网页产品，今日新增 397 星、总星数 56,804，是今日涨幅最高的项目。
-   - 原文：DavidHDev/react-bits（GitHub Trending）<https://github.com/DavidHDev/react-bits>
-5. **Ladybird：独立网页浏览器** —— 用 Rust 编写的真正独立网页浏览器，今日新增 161 星、总星数 73,663，属于浏览器引擎领域少见的从零自研项目。
-   - 原文：LadybirdBrowser/ladybird（GitHub Trending）<https://github.com/LadybirdBrowser/ladybird>
-6. **Google osv-scanner：开源漏洞扫描器** —— 基于 osv.dev 数据的 Go 语言漏洞扫描工具，今日新增 144 星、总星数 12,690，适合关注软件供应链安全的开发者。
-   - 原文：google/osv-scanner（GitHub Trending）<https://github.com/google/osv-scanner>
-7. **llmfit：一条命令匹配本地可跑模型** —— 覆盖数百个模型与提供商，用一条命令判断哪些模型能在你的硬件上运行，今日新增 45 星、总星数 42,521，对本地部署 LLM 的读者实用。
-   - 原文：AlexsJones/llmfit（GitHub Trending）<https://github.com/AlexsJones/llmfit>
-8. **motty：集成 SSH 与 AI 助手的桌面工具** —— 把 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 集成在一个原生窗口中，基于 Go 桌面框架 Viva 且不使用 webview，也可通过 Docker 在浏览器中运行，今日新增 124 星。
-   - 原文：t8y2/motty（GitHub Trending）<https://github.com/t8y2/motty>
+1. **DSPy：用编程而非提示词开发语言模型** —— 斯坦福 NLP 团队推出的 DSPy 框架主张用编程方式而非手工提示词来构建语言模型应用，今日新增 364 星、总星数 40,344，是 AI 方向学生值得关注的工具。
+   - 原文：stanfordnlp/dspy（GitHub Trending）<https://github.com/stanfordnlp/dspy>
+2. **Craft Anything：理解任意软件并自建** —— Rust 项目 Craft Anything 主打帮助用户理解任意软件的工作原理并动手复刻，今日新增 848 星、总星数 59,247，是当日热度最高的项目。
+   - 原文：storytold/craft-anything（GitHub Trending）<https://github.com/storytold/craft-anything>
+3. **misterdownloadmanager：纯 Rust 开源下载管理器** —— 一款从零用纯 Rust 编写的跨平台（Windows/Mac/Linux）开源下载管理器，今日新增 383 星、总星数 29,532，适合关注 Rust 工程实践的同学参考。
+   - 原文：anefzaoui/misterdownloadmanager（GitHub Trending）<https://github.com/anefzaoui/misterdownloadmanager>
+4. **Monica：个人 CRM 与智能体后端** —— PHP 项目 Monica 定位为个人 CRM，并可作为 AI 智能体的后端来记录亲友与商务关系，今日新增 149 星、总星数 26,878。
+   - 原文：monicahq/monica（GitHub Trending）<https://github.com/monicahq/monica>
 
 ## 🏀 NBA · 火箭 & 独行侠
 
-_火箭与独行侠今日直接对话，独行侠在弗拉格、欧文等8人伤缺的情况下仍以109:97领先火箭（第四节剩3:04），火箭三连败期间防守与篮板明显下滑；联盟层面，安东尼·戴维斯与德雷蒙德·格林互换东家的重磅交易已正式完成。_
+_独行侠在缺少弗拉格的情况下客场114-104击败火箭，火箭遭遇四连败，杜兰特赛后公开表达对球队现状的不满；独行侠下一场01-03 08:30客战老鹰，火箭01-04 08:00主场迎战骑士。_
 
-- 📊 火箭：战绩 22-11；下一场 01-04 08:00 骑士 @ 火箭
-- 📊 独行侠：战绩 20-11；下一场 01-03 08:30 独行侠 @ 老鹰
-- 📊 进行中：独行侠 109 : 97 火箭（3:04 - 4th）
-- 📊 其他比分：马刺 115 : 93 黄蜂；雄鹿 111 : 128 老鹰；快船 123 : 135 骑士；魔术 135 : 110 步行者；掘金 123 : 114 森林狼；篮网 129 : 105 国王；湖人 116 : 111 鹈鹕；热火 109 : 114 雷霆；尼克斯 102 : 121 太阳；马刺 120 : 101 奇才；魔术 104 : 119 活塞；快船 95 : 130 猛龙；76人 113 : 101 雄鹿
+- 📊 火箭：战绩 22-12；下一场 01-04 08:00 骑士 @ 火箭
+- 📊 独行侠：战绩 21-11；下一场 01-03 08:30 独行侠 @ 老鹰
+- 📊 已结束：独行侠 114 : 104 火箭（火箭负 ❌）· 得分最高 Alperen Sengun 21
+- 📊 即将开赛：01-03 08:30 独行侠 @ 老鹰
+- 📊 其他比分：马刺 120 : 101 奇才；魔术 104 : 119 活塞；快船 95 : 130 猛龙；76人 113 : 101 雄鹿；凯尔特人 121 : 107 爵士
 
-1. **独行侠109:97领先火箭，第四节剩3:04** —— 两队今日交手，独行侠在多名主力缺阵的情况下仍保持两位数领先；火箭正处于三连败，本场是止跌的关键机会。
-   - 原文：Dallas Mavericks vs Houston Rockets Box Score - January 01, 2027 - The Athletic（The New York Times · 01-02 09:52）<https://news.google.com/rss/articles/CBMiowFBVV95cUxPUkJNaUdwbzZDMlNzSWFNMFFuZTE0a1l0SlNwbW1HOW8tQS02QmxyYjdON2dzVk1TQjRsTFRsSWNKdXlWN21BcXZSQ3NBVUMxdzRLb3ptLUNGd01pN2J1WFc4TGlmdkZaVVJMS3FDa1hMNklmdjkwSUtHTGlFek56NXpFQkN3Y2NwcTZpSmpuVk1XcXh3WWlkWUtUVlhuZmd0X3Mw?oc=5>
-2. **独行侠官宣8人伤缺，欧文、弗拉格领衔** —— 独行侠对火箭一役有8名球员因伤缺阵，包括欧文与弗拉格，加福德等也在列；火箭面对的是超级残阵对手。
-   - 原文：火箭再遇超级残阵！独行侠官宣8人伤缺：欧文弗拉格领衔 加福德等在列（企鹅体育 · 01-02 08:43）<https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RQ0NvOHVDQUhkLTBUT1JEa1BXUzRRZnMtVkc0eV9GMUxRVHNEeWtOYjdqM1VSclRsNDRUQUhvRTJ2dXJsM1FrTXpCdG50RmdKNGJ1MVlZaFI5M3BERjVJMQ?oc=5>
-3. **弗拉格因手臂挫伤被排除出战火箭** —— 独行侠将弗拉格列为缺阵，原因是手臂挫伤；球队正处于5连胜，这一决定在赛前引发关注。
-   - 原文：Mavericks rule out Cooper Flagg vs. Rockets with star forward still tending to arm contusion（Dallas News · 01-02 08:10）<https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0YtcHpSZlR3YTdNT2FuXzFUdnphSWdmbER6bHlRQUc3Y21FNHFYMWNSckMwTnNCSm9LYkVjZVZLTjFpeHJtWlVkN3A5TThIVUduNjlNWWJxRnJhZU9VeXdWTGFJTFF0YzB0ZzY5T1VJclV0czBHdWJYd0hzTXJaWDZobnh3cVBOcVB0MFYwa21RNUxVQ1JLR0tHU0Z6NlJ4MEJYNi1TQlRDaTJSNnlF?oc=5>
-4. **火箭三连败期间防守明显下滑** —— 火箭在连败期间防守表现挣扎，与赛季初的强防守形成反差，是当前最需要解决的问题。
-   - 原文：Houston Rockets' defense has struggled during three-game losing streak（Rockets Wire · 01-02 09:38）<https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZkRxZW9kMWZZMFF5V0gyZ2FmY2JVaUxOMW5YaWprU2lFX3BlYUxMdWd3a090M3IzelFxcDNwUVdlbGVOeFRtQnBSaXJ5VWdYVndMdjVaX1c2YXE3TXhlZVJ5OExGU3ItVVAybnpxSFYxVHMzczJ2eS1ycUI1bUJJcWR2WUpKMVFSWDRXNFlwWGRCREo4em81NXBaVzQ1Y1o0RXB6Qy01Rkg2TUZPSmdjS3YwbzVUOHN3Y3pMQkpFWFZzdGVraWFIX1VZWVc3VVQzRFQxVmNyYlptSHpTd3JaTk5xSTZWdw?oc=5>
-5. **乌度卡：火箭近期多次输给阵容不整的球队** —— 火箭主帅乌度卡承认球队近期已多次输给缺兵少将的对手，并称赞独行侠新帅已找到节奏。
-   - 原文：弗拉格&欧文缺阵！乌度卡：火箭近期已多次输给阵容不整的球队（Sina Sports · 01-02 09:42）<https://news.google.com/rss/articles/CBMihAFBVV95cUxPekJoajgzVFpJS1JZdlRndFJJQi1tUVNuenJubE5FNWdmNFJ0OWFjQzlMZS1CWGdzMzZtVVg4bGtYb1ZRdGg1OFA3V1hQNktxdm1nZnZqdTYtcUFKdGU4eGJvQzVraEhyQVRqWExGNnpCTjBsSm9uMHVFZm92TWRVMUdmdTE?oc=5>
-6. **戴维斯交易正式完成，奇才继续评估格林去向** —— 安东尼·戴维斯加盟勇士的交易已正式生效，奇才 reportedly 允许德雷蒙德·格林暂时离队，继续探索交易或买断方案。
-   - 原文：With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green（CBS Sports NBA · 01-01 10:25）<https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/>
-7. **科尔与库里谈勇士交易戴维斯的保密操作** —— 勇士用格林换戴维斯的谈判圈极小，总经理邓利维甚至未咨询科尔与库里这两位王朝支柱。
-   - 原文：Steve Kerr, Steph Curry open up about Warriors’ secrecy surrounding Anthony Davis trade（Yahoo Sports NBA · 01-02 11:24）<https://sports.yahoo.com/nba/articles/steve-kerr-steph-curry-open-032455204.html>
-8. **MVP榜单更新：弗拉格升至第三** —— 美国2027年1月1日更新的MVP榜单中，独行侠新星库珀·弗拉格正式来到第三位。
-   - 原文：美国2027年1月1日NBA更新MVP榜单库珀弗拉格正式来到第三！Let’sgooooooooCoop!（虎扑体育网 · 01-02 07:28）<https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpekt5eWNvVWFjQ2I3TXpCY1Y4V0t2U25SdnZWSzlHR3Z5SHgzd25WU0VISHA2dXlySVVTek5pdmZMVFJBNFQyemxjbw?oc=5>
+1. **残阵独行侠客场114-104击败火箭** —— 独行侠在缺少弗拉格的情况下以114-104战胜火箭，火箭得分最高为申京21分。这是火箭近期低迷的延续，独行侠则靠替补群拿下这场德州内战。
+   - 原文：Short-handed Mavs got out of Houston with surprising 114-104 win over Rockets（NBA.com · 01-02 18:12）<https://news.google.com/rss/articles/CBMirAFBVV95cUxPNktwLTVUTHM0S2VCdnFTY05wejZhcG9CdTZsMU9QZG1YOWdhNWFRQlZoNHFjd3FaZDVyZ2JTUTRxb01UcFcwSGlIYnh5VmlmZnFtR0ptWEN3VVhFRTNXc3lnelV4VUE1elljMUlEWnM2bXNhSVVYS0k4cEZvZWJlLUFtMWM2SGE5dG5zaXJaWW9WZU8yTWJicmRCQlVMeExmUFk0cnJrRlU2empj?oc=5>
+2. **杜兰特赛后开炮：我讨厌球队现在的处境** —— 火箭四连败后，杜兰特赛后直言“我讨厌我们现在的处境”，并强调“不能再输第五场”。球队战绩22-12，但近期10战7败，更衣室情绪成为焦点。
+   - 原文：Kevin Durant unleashes postgame tirade: 'I hate where we are right now'（Yahoo Sports NBA · 01-02 23:32）<https://sports.yahoo.com/nba/articles/kevin-durant-unleashes-postgame-tirade-153221530.html>
+3. **杜兰特不满火箭打法，四连败后公开质疑** —— 报道指出杜兰特对火箭目前的比赛方式“很反感”，这是球队连续第四场失利后的表态，反映核心球员与球队状态之间的张力。
+   - 原文：Why Kevin Durant 'hates' how the Rockets are playing after fourth loss in a row（Houston Chronicle · 01-02 14:43）<https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTJqSVA3N0pDZ0w3YzJ1NF84VHZubEpEUFBwRnZEZ1N3WnZCR1JTQXRmcXNNcGQ0LWE3LTIzNFhrV081bm5rRXgzZHdCSmtfRWNHd3VZbFNKanl6cTZWZXMycnY3eUUtRU1jVktibVJTTEw1QnRxVUtaVDZTanFNdmlWdXE5RTJ0NHRGUUNRSEc3VkVyUUFXZGZYLWdnc1By?oc=5>
+4. **火箭连败后谁可能被交易？** —— 在近期连败背景下，有分析讨论火箭阵中可能被交易的球员。对关注火箭阵容调整的球迷来说，这是交易截止日前的观察线索。
+   - 原文：Which Rockets Player Could Be Traded After Recent Losing Streak?（Sports Illustrated · 01-03 00:30）<https://news.google.com/rss/articles/CBMisgFBVV95cUxNVW9lN0cxMm56UTVVd1hjcXBuWTh1Q1BNb1hLWnNPc1V3MkFjSURaa0lDeXRBX0dkbktLRE9kdTFmVUc4VFI3cm1fSHN6VHNIRk1FQUt4N1dKSGg3UjJmaGViQzdlNXlwU0I2QUNDb0xxYmRVNG9NNTBaUjZEbV9fRHd3Mk0zMkcySXZEVjcwcWs3WEl6QkN5NUFQdXBpQUFfc2J4RU1tckV4S3RXX1BlTFBR?oc=5>
+5. **火箭控卫短板：范弗里特/斯玛特/谢泼德平均命中率仅38.9%** —— 数据显示火箭控卫位置三名球员平均投篮命中率仅38.9%，成为球队进攻效率的明显短板，也解释了近期连败中的部分问题。
+   - 原文：火箭控卫短板！范弗里特/斯玛特/谢泼德的平均投篮命中率仅38.9%（Sina Sports · 01-02 22:45）<https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0FYODhYb2FELWpPbk1EeXJSXzRIZ195RWhzUVE4N2l0cGJIbG44c1U1amJHOUZqdmYxeEVHUnJ3a1h5R0R5STBYdjZEMVZYZDh4d3A5bWZjX2dVYVVkekVZNnpOQy1WYTJGbWFsQjc0ZUtubVdoakpybHppRUVMT1U3OU4?oc=5>
+6. **替补奇兵对火箭砍20分，独行侠轮换引发讨论** —— 一名此前出场不多的独行侠替补在对火箭的比赛中爆发砍下20分，带动球队取胜，也让独行侠的轮换安排成为讨论话题。
+   - 原文：Little-Used Backup's 20-Point Explosion Vs. Rockets Raises Mavs Rotation Questions（Yahoo Sports · 01-02 22:29）<https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmw1Nmxkekx2ZTBQY2JvQzNiWW4zRGJueGdoTzhDQ3dFUEdBN3gxaUtxOC0tdlo0UGRSSDlVMFdPeVo2ankzakhOLTFYUzhMeU56TXdSWmYzT00tNEYzUE1heklHY1NGbW1UMTVTZHZLbGtOQkYtWjhoOTNNNmVyUDA3bUE2eWVV?oc=5>
+7. **独行侠无弗拉格仍取胜：替补表现出色** —— 独行侠在弗拉格缺阵的情况下靠替补群的出色发挥拿下这场胜利，报道以五点观察复盘了这场“爆冷”胜利。
+   - 原文：5 thoughts from Mavericks-Rockets: Flagg-less Mavs grind out upset with stellar bench play（Dallas News · 01-02 12:19）<https://news.google.com/rss/articles/CBMisgFBVV95cUxOejJPTGtpdEt3UzlxaFFHaWd5OVNHM0NWRXJRcy1BQmhOZXJmN0dpbi1oZ05DY1NyLUdCc2xCRWh1SzJFVE1wQjVETUpld0ktbWg5aTRodGZnclZZa1hyN3d3Y1B3SGlLSFBheXZTdTZIVmFfTkxSYlFrZjdhU09PNlVkSmt4SFNQcGJPVTFZbWNDNTZYSzFRSGIzSGR5RjFpS01zY3ZwQUh5X2k5cG1UR0pB?oc=5>
+8. **独行侠vs老鹰前瞻：伤病、预测与首发** —— 独行侠将于01-03 08:30客场挑战老鹰，前瞻涵盖双方伤病情况、比分预测、赔率与预计首发，是赛前最实用的信息汇总。
+   - 原文：Hawks - Mavericks Preview: Injuries, Score Prediction, Odds & Projected Starters For Saturday's Game（Sports Illustrated · 01-03 01:00）<https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdVhhY255dDJfVmEwbW45cnhEVDByOVVCQWFUNGZUTnJVYnhsY2RoNEo5aXJiZ0ZPZkNPelJzS3JNbk1fNXlrUmZFYlNkMWMxck9rWS1STkNBLVFoQ1BfVVREM19wWVk3c253eXlsWnBITW43OFJKWkttWTVxcEp2eXJvTnhGemFDM0V4TEs5VjRfT2JDSVBINU45U2tyTEVoUXkyU1YxdlBFVVdYVEpyTkNiOFdqdFpzUmI3VF90MVBKdU1zYWxCRDJJbXJ5Z2FUemkxNVdHMA?oc=5>
 
 ## 🌍 国际新闻
 
-_美国与以色列恢复对伊朗的军事打击，伊朗以导弹反击，冲突波及伊拉克、以色列、科威特等地；特朗普称目标是胜利而非谈判，并称伊朗最高领袖可能已死亡。与此同时，加州遭遇风暴与龙卷风威胁，印度喜马拉雅地区雪崩造成至少65人死亡。_
+_美国与以色列重启对伊朗的大规模军事打击，伊朗反击波及多国，地区局势急剧升级；同时孟加拉国、伊拉克等地出现伤亡事件，全球领导人担忧冲突扩大冲击经济。_
 
-1. **美国与以色列对伊朗发动新一轮军事打击** —— 美国与以色列周五对伊朗发动新一轮军事打击，伊朗随即展开报复性攻击。这是当前全球最重大的安全事件，直接影响中东局势与能源市场。
-   - 原文：The U.S. and Israel have launched new strikes against Iran（NPR · 01-02 07:48）<https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran>
-2. **特朗普称伊朗最高领袖可能已在美方打击中身亡** —— 特朗普称伊朗最高领袖与伊斯兰革命卫队负责人有“50-50”的概率在美方打击中身亡，并排除谈判可能。此前他在采访中表示要的是对伊朗的胜利而非协议，并称自己“更倾向于动能手段”。
-   - 原文：Iran war live: Trump says Iran’s supreme leader may be dead after US strike（Al Jazeera · 01-02 08:00）<https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss>
-3. **伊朗向以色列发射导弹进行报复** —— 在美国与以色列恢复对伊朗打击后，伊朗向以色列发射导弹。冲突已从双边打击升级为区域性交火。
-   - 原文：Iran fires missiles at Israel in retaliation to US-Israeli strikes（Al Jazeera · 01-02 09:29）<https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss>
-4. **科威特称正在拦截来自伊朗的导弹袭击** —— 科威特表示正在拦截来自伊朗的导弹攻击，显示冲突外溢至海湾国家。以色列特拉维夫和耶路撒冷也报告爆炸声。
-   - 原文：Kuwait says it is intercepting missile attacks from Iran.（New York Times · 01-02 09:52）<https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran>
-5. **国会民主党人誓言限制特朗普动用军事力量** —— 参议院民主党新多数派表示将动用一切宪法工具约束总统，参议员舒默称“将用尽我们掌握的一切宪法工具来约束他”。国会与白宫在战争权力上的对抗值得关注。
-   - 原文：Congressional Democrats Vow to Curb Trump’s Use of Military Force（New York Times · 01-02 11:37）<https://www.nytimes.com/2027/01/01/world/middleeast/congressional-democrats-vow-to-curb-trumps-use-of-military-force.html>
-6. **印度喜马拉雅地区雪崩致至少65人死亡** —— 印度部长称，印控克什米尔一处偏远村庄被雪崩掩埋，至少65人死亡。当地移动网络中断、道路受阻，村民自行挖掘搜寻幸存者数日。
-   - 原文：India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir（NPR · 12-31 19:13）<https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir>
-7. **洛杉矶遭遇龙卷风与暴雨，玫瑰碗比赛史上首次中断** —— 洪水、疏散与龙卷风威胁迫使拥有百余年历史的元旦玫瑰碗比赛首次延期举行。加州同日遭遇强冬季风暴，洛杉矶街道被淹并引发泥石流。
-   - 原文：Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles（BBC World · 01-02 05:48）<https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss>
-8. **乌克兰发动年内最大规模反攻** —— “鲸鱼行动”显示战场势头已不再有利于俄罗斯。在美方斡旋的新年停火结束后，乌克兰全境发布导弹警报，俄乌互相指责对方数千次违反停火。
-   - 原文：Inside Ukraine’s Largest Counteroffensive of the Year（New York Times · 01-02 09:53）<https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html>
+1. **特朗普誓言持续大规模打击伊朗** —— 特朗普称美以行动旨在“瓦解并摧毁”伊朗威胁，但新一轮战事能否实现其设定的宏大目标尚不明朗。
+   - 原文：Live Updates: Trump Vows to Keep Up Large-Scale Strikes on Iran, Citing Increased Threats（New York Times · 01-03 01:33）<https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes>
+2. **美以新一轮打击伊朗要点梳理** —— 袭击发生在美以开战约10个月后，伊朗随即反击，攻击地区多国，冲突范围明显扩大。
+   - 原文：What to Know About the New U.S.-Israeli Attacks on Iran（New York Times · 01-02 23:25）<https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html>
+3. **打击目标包括核设施与使馆，伊朗实施报复** —— 美以重击伊朗后，德黑兰称已打击地区美军目标；至少六国报告导弹来袭，至少两座美国使馆遭袭。
+   - 原文：Targets of Recent Strikes Include Nuclear Complexes and Embassies（New York Times · 01-03 01:13）<https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html>
+4. **美以新一轮打击如何展开** —— 袭击引发海湾新一轮敌对行动，迪拜、卡塔尔、巴林、沙特均传出爆炸声，以色列、约旦和科威特称正应对导弹威胁。
+   - 原文：How fresh attacks on Iran by US and Israel have unfolded（BBC World · 01-02 19:15）<https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss>
+5. **伊拉克多地遇袭至少42人死亡** —— 伊拉克军方称，袭击波及10个省份的平民与安全人员，造成至少42人死亡、165人受伤。
+   - 原文：Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes（Al Jazeera · 01-03 00:28）<https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss>
+6. **多国领导人谴责对伊打击，担忧冲突扩大** —— 最新一轮美以打击与伊朗反击引发对全球经济受扰的担忧，多国领导人呼吁避免冲突升级。
+   - 原文：World Leaders Condemn Strikes on Iran, Fearing Wider Conflict（New York Times · 01-03 00:05）<https://www.nytimes.com/2027/01/02/world/middleeast/iran-strikes-global-reaction.html>
+7. **共和党对新增伊朗打击支持迟缓，民主党将主导国会** —— 特朗普所在政党在重启打击问题上分歧加大，民主党承诺挑战总统的军事行动。
+   - 原文：Republicans slow to back new Iran strikes as Democrats set to lead Congress（Al Jazeera · 01-03 00:47）<https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss>
+8. **孟加拉国冲突致至少9人死亡** —— 被罢免总理哈西娜返国失败后，其人民联盟支持者与当局在戈帕尔甘杰发生冲突，安全部队被指造成平民死亡。
+   - 原文：Nine killed in Bangladesh clashes after ousted PM Hasina’s failed return（Al Jazeera · 01-03 01:11）<https://www.aljazeera.com/news/2027/1/2/nine-killed-in-bangladesh-clashes-after-ousted-pm-hasinas-failed-return?traffic_source=rss>
